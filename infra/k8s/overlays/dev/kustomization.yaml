@@ -3,6 +3,8 @@ kind: Kustomization
 namespace: openerp-dev
 resources:
 - ../../base
+# Mailpit is a DEV-only application component of this tenant; see mailpit.yaml.
+- mailpit.yaml
 components:
 # Registry selector: GHCR, public packages, no pull secret. Switch to
 # registry-ovh-TODO-POC-K8S only once poc-k8s fills the exact OVH registry
