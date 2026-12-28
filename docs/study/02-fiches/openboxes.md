@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche operations candidate completed from GitHub metadata, checked default-branch commit, EPL-1.0 license endpoint evidence, WMS/supply-chain path evidence, docs evidence, Docker evidence, inventory/order/shipment/requisition views, API docs, and release metadata; fiche phase is 27/27 fiches, 100% complete after this sub-batch.
-À faire: Shortlist decision, EPL legal review, Graphify execution, and original inventory/WMS specs are not started; downstream WMS study remains 0% complete.
+À faire: Shortlist decision, EPL legal review, Engram execution, and original inventory/WMS specs are not started; downstream WMS study remains 0% complete.
 Attendu: Keep OpenBoxes as a strong inventory and stock-movement functional reference, especially for services with distributed stock, but do not treat EPL code as reusable into the MIT target without legal review.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Keep OpenBoxes as a strong inventory and stock-movement functional refe
 - Security risk: `Partial`. Evidence: users, roles, API authentication docs, uploads, reports, and logistics data create security surfaces. Unknown rationale: advisory history, auth model, dependency state, and tenancy were not audited.
 - Dependency risk: `Partial`. Evidence: Grails/Groovy stack, Docker, database configuration, templates, docs, and tests create a mature but legacy-feeling dependency surface. Unknown rationale: lockfile freshness and transitive CVEs were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `grails-app/domain`, `grails-app/services`, `grails-app/controllers`, `grails-app/views/inventory`, `grails-app/views/product`, `grails-app/views/requisition`, `grails-app/views/shipment`, `grails-app/views/stockMovement`, `grails-app/views/stockTransfer`, `docs/api-guide`, and `docs/user-guide`.
-- Reason: OpenBoxes is a strong WMS/inventory functional reference. EPL licensing means Graphify outputs should feed original specs rather than source reuse.
+- Reason: OpenBoxes is a strong WMS/inventory functional reference. EPL licensing means Engram outputs should feed original specs rather than source reuse.

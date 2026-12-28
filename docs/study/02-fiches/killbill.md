@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche sub-batch candidate completed from GitHub metadata, default-branch commit evidence, Apache-2.0 license endpoint evidence, module path evidence, API path evidence, database migration evidence, and release metadata; fiche phase is 20/27 fiches, about 74% complete after this sub-batch.
-À faire: Payment-plugin ecosystem review, deployment review, Graphify execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 20/27 fiches, about 74% complete after this sub-batch.
+À faire: Payment-plugin ecosystem review, deployment review, Engram execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 20/27 fiches, about 74% complete after this sub-batch.
 Attendu: Use this fiche as the strongest permissive subscription billing reference so far, with deeper review focused on catalog, subscription, invoicing, payment, and plugin boundaries.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use this fiche as the strongest permissive subscription billing referen
 - Security risk: `Partial`. Evidence: account, tenant, user context, plugin, and payment paths handle sensitive billing and payment flows. Unknown rationale: no security advisory history, auth model audit, or dependency vulnerability scan was performed.
 - Dependency risk: `Partial`. Evidence: Maven multi-module Java platform with many internal modules and payment/plugin integrations. Unknown rationale: transitive dependency exposure and plugin compatibility were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: yes, if subscription billing is shortlisted.
+- Engram target: yes, if subscription billing is shortlisted.
 - Modules/plugins to inspect: `api`, `catalog`, `subscription`, `entitlement`, `invoice`, `payment`, `usage`, `overdue`, `account`, `tenant`, `jaxrs`, `server`, and `beatrix`.
 - Reason: Apache-2.0 licensing and deep subscription-billing coverage make Kill Bill a strong technical and functional mapping candidate, with anti-copy review for detailed billing logic.

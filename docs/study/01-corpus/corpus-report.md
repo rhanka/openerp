@@ -3,8 +3,8 @@
 ## Progress
 
 Fait: 27 open source-oriented candidate projects with public repositories are listed in `candidates.csv`; mandatory seed rows are preserved; evidence-backed fiches exist for all candidates; license-file and checked-revision review is recorded in the fiches; shortlist v1 and proprietary public references are now linked study artifacts.
-À faire: Clone and Graphify selected repositories, synthesize cross-domain functional requirements, define MVP boundaries, and complete anti-copy controls; corpus and fiche discovery are 100% complete, while the wider study is about 70% complete.
-Attendu: Use `03-shortlist/shortlist.md` as the control document for Graphify scope, because the corpus is broad enough and deeper work should now be selective.
+À faire: Clone and Engram selected repositories, synthesize cross-domain functional requirements, define MVP boundaries, and complete anti-copy controls; corpus and fiche discovery are 100% complete, while the wider study is about 70% complete.
+Attendu: Use `03-shortlist/shortlist.md` as the control document for Engram scope, because the corpus is broad enough and deeper work should now be selective.
 
 ## Corpus Rules
 

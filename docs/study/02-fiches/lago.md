@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche sub-batch candidate completed from GitHub metadata, default-branch commit evidence, AGPL-3.0 license endpoint evidence, root repository path evidence, submodule evidence, Lago API metadata, event processor evidence, and deploy documentation evidence; fiche phase is 20/27 fiches, about 74% complete after this sub-batch.
-À faire: Submodule-depth review, legal review, Graphify execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 20/27 fiches, about 74% complete after this sub-batch.
+À faire: Submodule-depth review, legal review, Engram execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 20/27 fiches, about 74% complete after this sub-batch.
 Attendu: Use this fiche as a functional reference for usage-based billing and revenue operations, but keep all source-level reuse blocked for the MIT target because of AGPL.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use this fiche as a functional reference for usage-based billing and re
 - Security risk: `Partial`. Evidence: API keys, security logs, webhooks, payment providers, integrations, GraphQL, customer portal, and billing data paths are present. Unknown rationale: no advisory history, auth model audit, or dependency scan was performed.
 - Dependency risk: `Partial`. Evidence: root Go processor, Rails API, submodules, Kafka/Redis/PostgreSQL deployment paths, and many integrations create a broad dependency surface. Unknown rationale: lockfile freshness and transitive CVEs were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: root `events-processor`, `deploy`, `docs`, plus `getlago/lago-api` paths `app/controllers/api/v1`, `app/graphql`, `app/models`, `app/services`, `app/workers`, `config`, and `db`.
-- Reason: Lago is highly relevant for usage-based billing and revenue operations, but AGPL and submodule complexity mean Graphify outputs must feed independent written specs only.
+- Reason: Lago is highly relevant for usage-based billing and revenue operations, but AGPL and submodule complexity mean Engram outputs must feed independent written specs only.

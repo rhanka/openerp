@@ -20,7 +20,7 @@ The extension will study collaboration as a transverse product layer for:
 - bilingual French/English usage from the beginning.
 
 The study must preserve the same research discipline as the earlier OpenERP
-study: evidence-backed fiches, license posture, controlled Graphify use,
+study: evidence-backed fiches, license posture, controlled Engram use,
 functional maps, anti-copy boundaries, and a final synthesis update.
 
 ## 2. Product Positioning
@@ -51,7 +51,7 @@ The approved approach is a structured complement to the existing study:
 2. Write normalized fiches for the strongest candidates and key proprietary
    references.
 3. Clone and inspect selected open source repositories.
-4. Run Graphify on selected candidates where the license and product fit justify
+4. Run Engram on selected candidates where the license and product fit justify
    deeper technical analysis.
 5. Produce a collaboration functional map.
 6. Update the MVP recommendation with collaboration-specific options.
@@ -151,12 +151,12 @@ Permitted output is rewritten functional analysis: workflows, domain concepts,
 business rules, integration expectations, permission needs, and acceptance
 criteria expressed in OpenERP's own words.
 
-## 6. Graphify Use
+## 6. Engram Use
 
-Graphify must remain targeted. The extension should not run Graphify across the
+Engram must remain targeted. The extension should not run Engram across the
 entire raw corpus.
 
-Recommended Graphify targets:
+Recommended Engram targets:
 
 - one permissive knowledge/workspace candidate, if license verification confirms
   it is suitable;
@@ -168,7 +168,7 @@ Recommended Graphify targets:
   critical and the anti-copy dossier explicitly keeps them out of technical
   reuse.
 
-Each Graphify run must capture repository URL, branch/tag/commit, license files,
+Each Engram run must capture repository URL, branch/tag/commit, license files,
 included modules, generated HTML/JSON/report artifacts, extraction notes, and
 limitations.
 
@@ -200,7 +200,7 @@ The extension must deliver:
 1. Updated corpus report and candidates CSV entries for collaboration products.
 2. New fiches for selected collaboration candidates.
 3. Updated shortlist with collaboration-specific recommendations.
-4. Graphify artifacts and summaries for selected candidates.
+4. Engram artifacts and summaries for selected candidates.
 5. Collaboration functional map linked to the existing ERP/CRM map.
 6. MVP recommendation addendum for collaboration.
 7. Anti-copy addendum for collaboration-specific expression risk.
@@ -210,7 +210,7 @@ The extension must deliver:
 Suggested paths:
 
 - `docs/study/02-fiches/<candidate>.md` for new fiches;
-- `docs/study/05-graphify/<candidate-scope>/summary.md` for Graphify summaries;
+- `docs/study/05-engram/<candidate-scope>/summary.md` for Engram summaries;
 - `docs/study/06-functional-map/collaboration-functional-map.md`;
 - `docs/study/07-mvp/collaboration-mvp-addendum.md`;
 - `docs/study/08-anti-copy/collaboration-anti-copy-addendum.md`;
@@ -252,7 +252,7 @@ Before any final extension claim, run these checks:
 
 - corpus and fiche paths exist;
 - candidate licenses are recorded with source evidence;
-- Graphify artifacts are listed where generated;
+- Engram artifacts are listed where generated;
 - final synthesis Markdown is updated;
 - PPTX exists and opens or can be inspected programmatically;
 - no forbidden comparative point system language is introduced;

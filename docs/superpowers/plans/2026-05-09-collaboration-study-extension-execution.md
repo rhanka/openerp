@@ -4,16 +4,16 @@
 
 **Goal:** Extend the existing OpenERP study with an evidence-backed collaboration domain covering docs/wiki, work management, async communication, permissions, licensing, anti-copy controls, and final MD/PPTX synthesis updates.
 
-**Architecture:** This is a research execution plan, not application implementation. It extends the existing `docs/study/` structure, keeps raw clones under ignored `research/sources/`, runs Graphify only on selected repositories, and converts findings into OpenERP-written functional analysis before any later implementation work.
+**Architecture:** This is a research execution plan, not application implementation. It extends the existing `docs/study/` structure, keeps raw clones under ignored `research/sources/`, runs Engram only on selected repositories, and converts findings into OpenERP-written functional analysis before any later implementation work.
 
-**Tech Stack:** Markdown, CSV, Git, GitHub/web evidence, Graphify, shell verification, optional Playwright visual checks for diagrams and PPTX previews, Python or office tooling for PPTX update if needed.
+**Tech Stack:** Markdown, CSV, Git, GitHub/web evidence, Engram, shell verification, optional Playwright visual checks for diagrams and PPTX previews, Python or office tooling for PPTX update if needed.
 
 ---
 
 ## Avancement
 
 Fait: collaboration extension design is approved and pushed as `docs/superpowers/specs/2026-05-09-collaboration-study-extension-design.md`.
-À faire: execute corpus extension, fiches, clone evidence, Graphify, functional map, MVP addendum, anti-copy addendum, final synthesis MD, and PPTX; execution planning is 100% once this file is committed.
+À faire: execute corpus extension, fiches, clone evidence, Engram, functional map, MVP addendum, anti-copy addendum, final synthesis MD, and PPTX; execution planning is 100% once this file is committed.
 Attendu: execute this plan with parallel agents where file ownership is independent, because corpus/fiches/benchmarks can be researched concurrently before synthesis.
 
 ## Progress Reporting Rule
@@ -40,7 +40,7 @@ The plan covers:
 - async team communication patterns;
 - public proprietary benchmarks;
 - open source/source-available licensing;
-- Graphify for selected candidates;
+- Engram for selected candidates;
 - final synthesis and PPTX updates.
 
 The plan excludes:
@@ -63,7 +63,7 @@ Use these OpenERP-authored documents as the primary inputs:
 - `docs/study/01-corpus/corpus-report.md`
 - `docs/study/03-shortlist/shortlist.md`
 - `docs/study/04-proprietary-references/proprietary-reference-map.md`
-- `docs/study/05-graphify/README.md`
+- `docs/study/05-engram/README.md`
 - `docs/study/06-functional-map/global-functional-map.md`
 - `docs/study/07-mvp/mvp-recommendation.md`
 - `docs/study/08-anti-copy/anti-copy-dossier.md`
@@ -94,8 +94,8 @@ Create or modify these paths:
 - `docs/study/02-fiches/*.md`: add one fiche per selected collaboration candidate.
 - `docs/study/03-shortlist/shortlist.md`: add collaboration shortlist section.
 - `docs/study/04-proprietary-references/proprietary-reference-map.md`: add public collaboration benchmarks.
-- `docs/study/05-graphify/README.md`: add collaboration Graphify index.
-- `docs/study/05-graphify/<candidate-scope>/summary.md`: add selected Graphify summaries.
+- `docs/study/05-engram/README.md`: add collaboration Engram index.
+- `docs/study/05-engram/<candidate-scope>/summary.md`: add selected Engram summaries.
 - `docs/study/06-functional-map/collaboration-functional-map.md`: create collaboration map.
 - `docs/study/06-functional-map/global-functional-map.md`: link collaboration map into global map.
 - `docs/study/07-mvp/collaboration-mvp-addendum.md`: create MVP addendum.
@@ -105,7 +105,7 @@ Create or modify these paths:
 - `docs/study/11-final-package/final-synthesis.md`: update final synthesis.
 - `docs/study/11-final-package/openerp-final-synthesis.pptx`: update final deck.
 - `research/sources/`: ignored local clone directory.
-- `research/graphify/`: ignored raw Graphify output directory.
+- `research/engram/`: ignored raw Engram output directory.
 
 ## Parallelization Map
 
@@ -446,7 +446,7 @@ git push origin main
 **Files:**
 
 - Modify: `docs/study/03-shortlist/shortlist.md`
-- Modify: `docs/study/05-graphify/README.md`
+- Modify: `docs/study/05-engram/README.md`
 
 - [ ] **Step 1: Add collaboration shortlist section**
 
@@ -461,20 +461,20 @@ Do not introduce a comparative point system.
 
 - [ ] **Step 2: Add source clone inventory section**
 
-Add `## Collaboration Source Inventory` to `docs/study/05-graphify/README.md` with:
+Add `## Collaboration Source Inventory` to `docs/study/05-engram/README.md` with:
 
 - target clone path under `research/sources/`;
-- intended Graphify or no-Graphify treatment;
+- intended Engram or no-Engram treatment;
 - license caution;
 - evidence still needed.
 
-- [ ] **Step 3: Verify shortlist and Graphify index**
+- [ ] **Step 3: Verify shortlist and Engram index**
 
 Run:
 
 ```bash
 rg -n "Collaboration Extension|functional reference only|proprietary benchmark only|deeper technical study" docs/study/03-shortlist/shortlist.md
-rg -n "Collaboration Source Inventory|research/sources|Graphify" docs/study/05-graphify/README.md
+rg -n "Collaboration Source Inventory|research/sources|Engram" docs/study/05-engram/README.md
 ```
 
 Expected: collaboration shortlist and source inventory sections are present.
@@ -485,17 +485,17 @@ Run:
 
 ```bash
 git status --short --branch
-git add docs/study/03-shortlist/shortlist.md docs/study/05-graphify/README.md
+git add docs/study/03-shortlist/shortlist.md docs/study/05-engram/README.md
 git commit -m "Define collaboration shortlist"
 git push origin main
 ```
 
-## Task 7: Clone And Graphify Selected Candidates
+## Task 7: Clone And Engram Selected Candidates
 
 **Files:**
 
-- Modify: `docs/study/05-graphify/README.md`
-- Create: `docs/study/05-graphify/<candidate-scope>/summary.md`
+- Modify: `docs/study/05-engram/README.md`
+- Create: `docs/study/05-engram/<candidate-scope>/summary.md`
 
 - [ ] **Step 1: Clone selected repositories outside git**
 
@@ -517,22 +517,22 @@ For each selected repository, record:
 - HEAD commit;
 - license file path;
 - date checked;
-- reason Graphify is or is not appropriate.
+- reason Engram is or is not appropriate.
 
-Use `docs/study/05-graphify/README.md` for the clone evidence table.
+Use `docs/study/05-engram/README.md` for the clone evidence table.
 
-- [ ] **Step 3: Run Graphify where approved**
+- [ ] **Step 3: Run Engram where approved**
 
-For each approved candidate, run Graphify against targeted modules only. Store raw output under:
+For each approved candidate, run Engram against targeted modules only. Store raw output under:
 
 ```text
-research/graphify/<candidate-scope>/
+research/engram/<candidate-scope>/
 ```
 
 Create a concise summary under:
 
 ```text
-docs/study/05-graphify/<candidate-scope>/summary.md
+docs/study/05-engram/<candidate-scope>/summary.md
 ```
 
 Each summary must include:
@@ -545,13 +545,13 @@ Each summary must include:
 - functional findings rewritten in OpenERP language;
 - anti-copy limitations.
 
-- [ ] **Step 4: Verify Graphify summaries**
+- [ ] **Step 4: Verify Engram summaries**
 
 Run:
 
 ```bash
-rg -n "repository URL|HEAD commit|license evidence|modules inspected|OpenERP language|anti-copy" docs/study/05-graphify
-git status --short --ignored research/sources research/graphify
+rg -n "repository URL|HEAD commit|license evidence|modules inspected|OpenERP language|anti-copy" docs/study/05-engram
+git status --short --ignored research/sources research/engram
 ```
 
 Expected: summaries contain provenance and ignored raw directories are not staged.
@@ -562,8 +562,8 @@ Run:
 
 ```bash
 git status --short --branch
-git add docs/study/05-graphify/README.md docs/study/05-graphify
-git commit -m "Add collaboration Graphify summaries"
+git add docs/study/05-engram/README.md docs/study/05-engram
+git commit -m "Add collaboration Engram summaries"
 git push origin main
 ```
 

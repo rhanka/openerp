@@ -4,9 +4,9 @@
 
 **Goal:** Produce an evidence-backed open source product study that decides which ERP/CRM/back-office modules to build first, which projects can safely inform them, and which research artifacts should feed later Svelte/TypeScript/TypeScript+Rust implementation specs.
 
-**Architecture:** This is a research execution plan, not application code. It creates a structured study workspace under `docs/study/`, keeps cloned source repositories outside git under `research/sources/`, runs Graphify only after the first assessment, and turns raw findings into written functional specs and decision reports.
+**Architecture:** This is a research execution plan, not application code. It creates a structured study workspace under `docs/study/`, keeps cloned source repositories outside git under `research/sources/`, runs Engram only after the first assessment, and turns raw findings into written functional specs and decision reports.
 
-**Tech Stack:** Markdown, CSV, GitHub CLI, Git, Graphify TypeScript runtime, shell verification commands, optional web/browser research for public product references.
+**Tech Stack:** Markdown, CSV, GitHub CLI, Git, Engram TypeScript runtime, shell verification commands, optional web/browser research for public product references.
 
 ---
 
@@ -27,8 +27,8 @@ Fait: 100%
 - Produce candidate fiches.
 - Select shortlist.
 - Clone shortlist repositories.
-- Run Graphify on approved shortlist targets.
-- Produce final corpus report, positioning report, functional map, MVP recommendation, license dossier, and Graphify dossier.
+- Run Engram on approved shortlist targets.
+- Produce final corpus report, positioning report, functional map, MVP recommendation, license dossier, and Engram dossier.
 
 Attendu: decision/action
 
@@ -56,7 +56,7 @@ The plan separates:
 - discovery of open source products;
 - legal/license risk assessment;
 - functional coverage assessment;
-- deep source analysis and Graphify;
+- deep source analysis and Engram;
 - written functional specs that can later feed implementation.
 
 ## Assessment Method
@@ -93,12 +93,12 @@ Create and maintain these files and directories:
 - `docs/study/02-fiches/`: one candidate fiche per project.
 - `docs/study/03-shortlist/shortlist.md`: shortlist and rationale by domain.
 - `docs/study/04-proprietary-references/proprietary-reference-map.md`: public benchmark references only.
-- `docs/study/05-graphify/README.md`: Graphify run index and provenance.
+- `docs/study/05-engram/README.md`: Engram run index and provenance.
 - `docs/study/06-functional-map/global-functional-map.md`: cross-domain functional map.
 - `docs/study/07-mvp/mvp-recommendation.md`: MVP recommendation and deferred domains.
 - `docs/study/08-anti-copy/anti-copy-dossier.md`: recoding rules and audit checklist.
 - `research/sources/`: local clones of shortlisted repositories, excluded from git.
-- `research/graphify/`: Graphify outputs, excluded from git unless a specific report is intentionally summarized into `docs/study/05-graphify/`.
+- `research/engram/`: Engram outputs, excluded from git unless a specific report is intentionally summarized into `docs/study/05-engram/`.
 
 ## Task 1: Repository Study Workspace
 
@@ -119,7 +119,7 @@ Modify `.gitignore` so it contains these lines:
 openerp-scope-map-viewport.png
 *.swp
 research/sources/
-research/graphify/
+research/engram/
 ```
 
 - [ ] **Step 2: Create study index**
@@ -343,14 +343,14 @@ Create `docs/study/02-fiches/odoo.md`. Include these sections with evidence-back
 - `Functional Coverage`
 - `Architecture And Operations`
 - `Risks`
-- `Graphify Eligibility`
+- `Engram Eligibility`
 
 Required facts:
 
 - Project: Odoo.
 - Repository: `https://github.com/odoo/odoo`.
 - Primary site: `https://www.odoo.com`.
-- Graphify target: yes.
+- Engram target: yes.
 - Reason: mandatory target from approved spec.
 
 Do not commit until every section contains evidence or an explicit `Unknown` rationale.
@@ -362,7 +362,7 @@ Create `docs/study/02-fiches/twenty.md` using the same sections. Required facts:
 - Project: Twenty.
 - Repository: `https://github.com/twentyhq/twenty`.
 - Primary site: `https://twenty.com`.
-- Graphify target: yes.
+- Engram target: yes.
 - Reason: mandatory target from approved spec.
 
 Do not commit until every section contains evidence or an explicit `Unknown` rationale.
@@ -374,8 +374,8 @@ Create `docs/study/02-fiches/erpnext.md` using the same sections. Required facts
 - Project: ERPNext.
 - Repository: `https://github.com/frappe/erpnext`.
 - Primary site: `https://erpnext.com`.
-- Graphify target: conditional.
-- Reason: Graphify if initial assessment keeps ERPNext in the shortlist.
+- Engram target: conditional.
+- Reason: Engram if initial assessment keeps ERPNext in the shortlist.
 
 Do not commit until every section contains evidence or an explicit `Unknown` rationale.
 
@@ -386,8 +386,8 @@ Create `docs/study/02-fiches/dolibarr.md` using the same sections. Required fact
 - Project: Dolibarr.
 - Repository: `https://github.com/Dolibarr/dolibarr`.
 - Primary site: `https://www.dolibarr.org`.
-- Graphify target: conditional.
-- Reason: Graphify if initial assessment keeps Dolibarr in the shortlist for ERP/back-office coverage.
+- Engram target: conditional.
+- Reason: Engram if initial assessment keeps Dolibarr in the shortlist for ERP/back-office coverage.
 
 Do not commit until every section contains evidence or an explicit `Unknown` rationale.
 
@@ -396,10 +396,10 @@ Do not commit until every section contains evidence or an explicit `Unknown` rat
 Run:
 
 ```bash
-rg -n "Project: Odoo|Project: Twenty|Project: ERPNext|Project: Dolibarr|Graphify target" docs/study/02-fiches
+rg -n "Project: Odoo|Project: Twenty|Project: ERPNext|Project: Dolibarr|Engram target" docs/study/02-fiches
 ```
 
-Expected: output proves all four fiches exist and declare Graphify eligibility.
+Expected: output proves all four fiches exist and declare Engram eligibility.
 
 - [ ] **Step 6: Commit first fiches**
 
@@ -431,7 +431,7 @@ Each fiche must include evidence for:
 - SaaS/self-hosted/Kubernetes relevance;
 - integration/API maturity;
 - risks;
-- Graphify eligibility.
+- Engram eligibility.
 
 - [ ] **Step 2: Update candidate CSV from fiches**
 
@@ -507,7 +507,7 @@ For each row, state public benchmark use and reuse boundary. The reuse boundary 
 Run:
 
 ```bash
-rg -n "Odoo|Twenty|Graphify|Workday|Wave|QuickBooks|No code|no code" docs/study/03-shortlist docs/study/04-proprietary-references
+rg -n "Odoo|Twenty|Engram|Workday|Wave|QuickBooks|No code|no code" docs/study/03-shortlist docs/study/04-proprietary-references
 ```
 
 Expected: output shows mandatory shortlist entries and proprietary reuse boundary.
@@ -526,7 +526,7 @@ git --git-dir=.git-local --work-tree=. commit -m "Select study shortlist"
 **Files:**
 
 - Create: `research/sources/README.md`
-- Create or modify: `docs/study/05-graphify/README.md`
+- Create or modify: `docs/study/05-engram/README.md`
 
 - [ ] **Step 1: Create local source README**
 
@@ -534,12 +534,12 @@ Create `research/sources/README.md` explaining:
 
 - local clones are used for study analysis;
 - the directory is excluded from git;
-- every clone must be documented in `docs/study/05-graphify/README.md`;
-- required clone metadata: repository URL, branch, commit, clone date, license file path, Graphify run status.
+- every clone must be documented in `docs/study/05-engram/README.md`;
+- required clone metadata: repository URL, branch, commit, clone date, license file path, Engram run status.
 
 - [ ] **Step 2: Clone shortlisted repositories**
 
-For each project marked for Graphify in `docs/study/03-shortlist/shortlist.md`, run:
+For each project marked for Engram in `docs/study/03-shortlist/shortlist.md`, run:
 
 ```bash
 mkdir -p research/sources
@@ -550,14 +550,14 @@ git -C research/sources/PROJECT_SLUG branch --show-current
 
 Replace `REPOSITORY_URL` and `PROJECT_SLUG` in the command before execution.
 
-- [ ] **Step 3: Create Graphify run index**
+- [ ] **Step 3: Create Engram run index**
 
-Create `docs/study/05-graphify/README.md` with:
+Create `docs/study/05-engram/README.md` with:
 
 - `Progress`
-- one run table with project, repository, local path, branch, commit, license path, Graphify status, and notes;
+- one run table with project, repository, local path, branch, commit, license path, Engram status, and notes;
 - Odoo and Twenty rows;
-- rows for every additional Graphify target approved by shortlist.
+- rows for every additional Engram target approved by shortlist.
 
 - [ ] **Step 4: Verify clone documentation**
 
@@ -565,98 +565,98 @@ Run:
 
 ```bash
 find research/sources -maxdepth 2 -name .git -type d | sort
-rg -n "Odoo|Twenty|research/sources|Graphify status" docs/study/05-graphify/README.md
+rg -n "Odoo|Twenty|research/sources|Engram status" docs/study/05-engram/README.md
 ```
 
-Expected: the `find` command prints one `.git` directory per cloned target; the Graphify index names each target.
+Expected: the `find` command prints one `.git` directory per cloned target; the Engram index names each target.
 
 - [ ] **Step 5: Commit clone documentation**
 
 Run:
 
 ```bash
-git --git-dir=.git-local --work-tree=. add research/sources/README.md docs/study/05-graphify/README.md
+git --git-dir=.git-local --work-tree=. add research/sources/README.md docs/study/05-engram/README.md
 git --git-dir=.git-local --work-tree=. commit -m "Document shortlist source clones"
 ```
 
-## Task 9: Graphify Runs
+## Task 9: Engram Runs
 
 **Files:**
 
-- Modify: `docs/study/05-graphify/README.md`
-- Create: one `docs/study/05-graphify/PROJECT_SLUG-summary.md` file per Graphify target.
+- Modify: `docs/study/05-engram/README.md`
+- Create: one `docs/study/05-engram/PROJECT_SLUG-summary.md` file per Engram target.
 
-- [ ] **Step 1: Verify Graphify runtime**
+- [ ] **Step 1: Verify Engram runtime**
 
 Run:
 
 ```bash
-GRAPHIFY_BIN=$(command -v graphify 2>/dev/null || true)
+ENGRAM_BIN=$(command -v engram 2>/dev/null || true)
 NODE_BIN=$(command -v node 2>/dev/null || true)
-test -n "$GRAPHIFY_BIN"
+test -n "$ENGRAM_BIN"
 test -n "$NODE_BIN"
 ```
 
 Expected: both `test` commands pass. If either fails, stop and report the missing dependency in the required progress format.
 
-- [ ] **Step 2: Run Graphify on each approved target**
+- [ ] **Step 2: Run Engram on each approved target**
 
 For each approved target:
 
 ```bash
-graphify research/sources/PROJECT_SLUG --scope auto
+engram research/sources/PROJECT_SLUG --scope auto
 ```
 
 Replace `PROJECT_SLUG` before execution.
 
 Expected:
 
-- `.graphify/.graphify_runtime.json` exists in the Graphify working context;
+- `.engram/.engram_runtime.json` exists in the Engram working context;
 - the runtime JSON contains `"runtime": "typescript"`;
-- Graphify produces HTML, JSON, and report artifacts.
+- Engram produces HTML, JSON, and report artifacts.
 
 - [ ] **Step 3: Archive run outputs outside git**
 
-For each project, copy or move Graphify generated outputs to:
+For each project, copy or move Engram generated outputs to:
 
 ```text
-research/graphify/PROJECT_SLUG/
+research/engram/PROJECT_SLUG/
 ```
 
-Do not commit large generated Graphify artifacts unless the user explicitly asks.
+Do not commit large generated Engram artifacts unless the user explicitly asks.
 
-- [ ] **Step 4: Write Graphify summaries**
+- [ ] **Step 4: Write Engram summaries**
 
-For each project, create `docs/study/05-graphify/PROJECT_SLUG-summary.md` with:
+For each project, create `docs/study/05-engram/PROJECT_SLUG-summary.md` with:
 
-- provenance: repository, local path, commit, Graphify output path, and TypeScript runtime proof;
+- provenance: repository, local path, commit, Engram output path, and TypeScript runtime proof;
 - key communities;
 - architecture signals;
 - functional signals;
 - reuse and anti-copy notes;
 - impact on future functional specs.
 
-- [ ] **Step 5: Update Graphify index**
+- [ ] **Step 5: Update Engram index**
 
-In `docs/study/05-graphify/README.md`, mark each completed run and link its summary file.
+In `docs/study/05-engram/README.md`, mark each completed run and link its summary file.
 
-- [ ] **Step 6: Verify Graphify summaries**
+- [ ] **Step 6: Verify Engram summaries**
 
 Run:
 
 ```bash
-rg -n "TypeScript runtime|completed|Graphify output path|anti-copy" docs/study/05-graphify
+rg -n "TypeScript runtime|completed|Engram output path|anti-copy" docs/study/05-engram
 ```
 
 Expected: runtime and completion evidence appears for each run.
 
-- [ ] **Step 7: Commit Graphify summaries**
+- [ ] **Step 7: Commit Engram summaries**
 
 Run:
 
 ```bash
-git --git-dir=.git-local --work-tree=. add docs/study/05-graphify
-git --git-dir=.git-local --work-tree=. commit -m "Summarize Graphify analysis"
+git --git-dir=.git-local --work-tree=. add docs/study/05-engram
+git --git-dir=.git-local --work-tree=. commit -m "Summarize Engram analysis"
 ```
 
 ## Task 10: Functional Map
@@ -809,7 +809,7 @@ Update `docs/study/README.md` Current Status to state:
 - corpus completed;
 - candidate fiches completed;
 - shortlist completed;
-- Graphify summaries completed;
+- Engram summaries completed;
 - functional map completed;
 - MVP recommendation completed;
 - anti-copy dossier completed;
@@ -821,7 +821,7 @@ Update `docs/study/01-corpus/corpus-report.md` with:
 
 - corpus size;
 - number of shortlisted candidates;
-- number of Graphify runs completed;
+- number of Engram runs completed;
 - strongest functional references by domain;
 - strongest permissive-license references by domain;
 - higher-risk copyleft functional references by domain;
@@ -871,11 +871,11 @@ Spec requirement coverage:
 - Odoo, Twenty, ERPNext, Dolibarr mandatory seeds: Task 3 and Task 5.
 - Proprietary products as benchmark only: Task 7.
 - License and anti-copy policy: Task 2 and Task 12.
-- Graphify after assessment on shortlist: Task 8 and Task 9.
+- Engram after assessment on shortlist: Task 8 and Task 9.
 - Progressive specs and MVP recommendation: Task 10 and Task 11.
 - Progress reporting format: Task 1 and every checkpoint rule.
 
 Commit rule:
 
 - Commit after each task with the exact commit message in that task.
-- Keep generated clones and large Graphify outputs out of git unless the user explicitly asks to version them.
+- Keep generated clones and large Engram outputs out of git unless the user explicitly asks to version them.

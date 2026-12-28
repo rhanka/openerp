@@ -3,8 +3,8 @@
 ## Progress
 
 Fait: Fiche mandatory seed candidate completed from public repository metadata, root license evidence, README evidence, and module directory evidence; fiche work about 100% complete.
-À faire: Legal review, anti-copy audit design, and Graphify execution are not started; downstream study work about 0% complete.
-Attendu: Use this fiche as an input to shortlist and Graphify planning because Odoo is a mandatory target from the approved spec.
+À faire: Legal review, anti-copy audit design, and Engram execution are not started; downstream study work about 0% complete.
+Attendu: Use this fiche as an input to shortlist and Engram planning because Odoo is a mandatory target from the approved spec.
 
 ## Identity
 
@@ -49,8 +49,8 @@ Attendu: Use this fiche as an input to shortlist and Graphify planning because O
 - Maintenance risk: `Partial`. Evidence: repository metadata updated on 2026-05-06 and star count was 50,487, suggesting active maintenance. Concern: the open/community repository may not include every commercial module needed for services, subscriptions, payroll, or advanced localization.
 - Dependency risk: `Partial`. Evidence: `requirements.txt` pins many Python dependencies and includes version splits by Python runtime and OS packaging baseline, including security-related pin comments. Unknown rationale: dependency freshness and CVE exposure were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: yes.
+- Engram target: yes.
 - Modules/plugins to inspect: `addons/crm`, `addons/account`, `addons/l10n_ca`, `addons/hr`, `addons/hr_attendance`, `addons/hr_holidays`, `addons/hr_timesheet`, `addons/project`, `addons/sale_timesheet`, `addons/sale_service`, `addons/mrp`, `addons/stock`, `addons/maintenance`, `addons/repair`, and API/integration modules `addons/api_doc` and `addons/rpc`.
-- Reason: Mandatory target from approved spec. Graphify should focus on functional structure and module relationships, not source reuse.
+- Reason: Mandatory target from approved spec. Engram should focus on functional structure and module relationships, not source reuse.

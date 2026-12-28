@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche batch candidate completed from GitHub metadata, default-branch commit evidence, license endpoint evidence, README evidence, package metadata, Python metadata, and module path evidence; fiche phase is 11/27 fiches, about 41% complete after this batch.
-À faire: Legal review, ERPNext integration audit, Graphify execution, and remaining corpus fiches outside this batch are not completed; fiche phase is 11/27 fiches, about 41% complete after this batch.
+À faire: Legal review, ERPNext integration audit, Engram execution, and remaining corpus fiches outside this batch are not completed; fiche phase is 11/27 fiches, about 41% complete after this batch.
 Attendu: Use this fiche as a modern Frappe-based CRM functional reference only, especially for sales workflow and ERPNext integration expectations.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use this fiche as a modern Frappe-based CRM functional reference only, 
 - Security risk: `Unknown`. Evidence checked: source paths include auth and session APIs, but no security policy, advisory history, permission model audit, or dependency scan was performed.
 - Dependency risk: `Partial`. Evidence: `pyproject.toml` depends on Frappe develop range and Twilio; frontend uses a yarn-managed Vue/Frappe UI stack. Unknown rationale: transitive dependency and Frappe version upgrade risk were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `crm/fcrm/doctype/crm_lead`, `crm/fcrm/doctype/crm_deal`, `crm/fcrm/doctype/crm_contacts`, `crm/fcrm/doctype/crm_organization`, `crm/fcrm/doctype/crm_call_log`, `crm/fcrm/doctype/crm_dashboard`, `crm/fcrm/doctype/crm_product`, `crm/api`, `frontend`, and `docker`.
-- Reason: Frappe CRM is a focused modern CRM candidate with useful sales workflow and integration evidence. Graphify should run only if the shortlist needs a Frappe CRM comparison distinct from ERPNext, and outputs must remain functional analysis because of AGPL.
+- Reason: Frappe CRM is a focused modern CRM candidate with useful sales workflow and integration evidence. Engram should run only if the shortlist needs a Frappe CRM comparison distinct from ERPNext, and outputs must remain functional analysis because of AGPL.

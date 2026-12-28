@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche batch candidate completed from GitHub metadata, default-branch commit evidence, root license evidence, README evidence, composer metadata, and plugin path evidence; fiche phase is 11/27 fiches, about 41% complete after this batch.
-À faire: Legal attribution review, plugin maturity review, Graphify execution, and remaining corpus fiches outside this batch are not completed; fiche phase is 11/27 fiches, about 41% complete after this batch.
+À faire: Legal attribution review, plugin maturity review, Engram execution, and remaining corpus fiches outside this batch are not completed; fiche phase is 11/27 fiches, about 41% complete after this batch.
 Attendu: Use this fiche as the main permissive-license ERP candidate in this batch, with deeper review focused on plugin completeness and implementation maturity.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use this fiche as the main permissive-license ERP candidate in this bat
 - Security risk: `Partial`. Evidence: README claims role-based access control through Filament Shield; `composer.json` includes Laravel Sanctum and security-related admin dependencies. Unknown rationale: no security policy, advisory history, permission model audit, or dependency vulnerability scan was performed.
 - Dependency risk: `Partial`. Evidence: Laravel 11, Filament 5, Livewire 4, TailwindCSS 4, and multiple Laravel packages appear in `composer.json`. Unknown rationale: lockfile freshness, CVEs, and plugin dependency boundaries were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `plugins/webkul/accounting`, `plugins/webkul/accounts`, `plugins/webkul/invoices`, `plugins/webkul/payments`, `plugins/webkul/inventories`, `plugins/webkul/products`, `plugins/webkul/purchases`, `plugins/webkul/sales`, `plugins/webkul/contacts`, `plugins/webkul/partners`, `plugins/webkul/employees`, `plugins/webkul/time-off`, `plugins/webkul/timesheets`, `plugins/webkul/projects`, `plugins/webkul/security`, and `routes/api.php`.
 - Reason: MIT licensing and broad ERP plugin coverage make Aureus ERP a candidate for deeper technical mapping if shortlist review confirms plugin maturity and domain completeness.

@@ -27,4 +27,4 @@ docs
 # Local agent working directories. Not gitignored everywhere, no business in an
 # image, and they can hold session material.
 .h2a
-.graphify
+.engram

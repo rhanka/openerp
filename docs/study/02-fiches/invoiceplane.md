@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche sub-batch candidate completed from GitHub metadata, default-branch commit evidence, license file evidence, README evidence, composer metadata, and module path evidence; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
-À faire: Trademark review, localization audit, Graphify execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
+À faire: Trademark review, localization audit, Engram execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
 Attendu: Use this fiche as a cautious invoicing reference pending legal and attribution review, with deeper review focused on recurring invoices, tax configuration, and trademark boundaries.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use this fiche as a cautious invoicing reference pending legal and attr
 - Security risk: `Partial`. Evidence: README documents recent security hardening and security reporting guidance; `composer.json` includes PDF, mail, random compatibility, and payment dependencies. Unknown rationale: advisory history and dependency vulnerability scan were not performed.
 - Dependency risk: `Partial`. Evidence: `composer.json` depends on CodeIgniter, mPDF, PHPMailer, Stripe, Guzzle, HTMLPurifier, QR code, and dotenv packages. Unknown rationale: lockfile freshness and transitive CVEs were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `application/modules/clients`, `application/modules/invoices`, `application/modules/payments`, `application/modules/quotes`, `application/modules/reports`, `application/modules/settings`, `application/modules/setup`, `application/config`, and `application/language`.
-- Reason: InvoicePlane is useful for an original small-business invoicing functional specification, especially for quote-to-invoice, recurring invoice, payment, and reporting workflows. Graphify outputs should remain functional-spec-first until legal review clears any narrower technical reuse.
+- Reason: InvoicePlane is useful for an original small-business invoicing functional specification, especially for quote-to-invoice, recurring invoice, payment, and reporting workflows. Engram outputs should remain functional-spec-first until legal review clears any narrower technical reuse.

@@ -2,7 +2,7 @@
 
 ## Progress
 
-Fait: Global functional map drafted from corpus fiches, shortlist, and twenty-nine Graphify runs across ERP, CRM, billing, HR/time, manufacturing/WMS, BI, and automation anchors.
+Fait: Global functional map drafted from corpus fiches, shortlist, and twenty-nine Engram runs across ERP, CRM, billing, HR/time, manufacturing/WMS, BI, and automation anchors.
 À faire: Convert selected MVP domains into deeper implementation-ready module specs, then complete anti-copy and Canada/Quebec statutory dossiers; overall study is about 98% complete.
 Attendu: Use this map as the product boundary for MVP decisions, with service companies first and manufacturing as an optional vertical pack.
 
@@ -54,7 +54,7 @@ The future implementation target remains:
 | Reporting | Saved views, operational reports, dashboards, KPI widgets, exports, scheduled delivery, row-level and role-aware access. | Superset backend/frontend, Odoo dashboards/reporting, Kimai reporting. | Build native operational reporting in MVP; advanced BI integration later. |
 | Automation | Typed triggers, typed actions, approvals, notifications, scheduled jobs, webhooks, import/export jobs, audit trails. | Twenty workflow, Node-RED runtime/editor, Odoo automation adjacency. | Build narrow domain-safe automation in MVP. |
 | Integrations | Webhooks, REST/JSON APIs, import/export, email/calendar connectors, payment provider connectors, accounting/payroll integrations, BI/automation adapters. | Twenty SDK/deployment, Node-RED, OpenMeter API/runtime, Kill Bill APIs. | Build core API and webhook model in MVP. |
-| Collaboration | Comments, mentions, files, pages, lightweight tasks, decisions, approvals, async object threads, notifications, permission-aware search, and customer-visible collaboration. | BookStack, Baserow, Zulip Graphify summaries; Huly, Plane, OpenProject, Mattermost, Rocket.Chat, Notion, ClickUp, Airtable, Monday.com, Asana, Slack, and Teams as bounded references. | Add as a transverse ERP/CRM layer; start object-bound, not as a generic workspace or chat clone. |
+| Collaboration | Comments, mentions, files, pages, lightweight tasks, decisions, approvals, async object threads, notifications, permission-aware search, and customer-visible collaboration. | BookStack, Baserow, Zulip Engram summaries; Huly, Plane, OpenProject, Mattermost, Rocket.Chat, Notion, ClickUp, Airtable, Monday.com, Asana, Slack, and Teams as bounded references. | Add as a transverse ERP/CRM layer; start object-bound, not as a generic workspace or chat clone. |
 
 ## Collaboration Extension
 
@@ -92,7 +92,7 @@ their domain specs are written.
 
 ## Cross-Domain Object Spine
 
-These objects should be stable across modules because Graphify repeatedly surfaced them as integration points:
+These objects should be stable across modules because Engram repeatedly surfaced them as integration points:
 
 | Object | Why It Matters |
 | --- | --- |

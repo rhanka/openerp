@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche sub-batch candidate completed from GitHub metadata, default-branch commit evidence, license endpoint evidence, Symfony path evidence, API controller evidence, entity evidence, invoice evidence, and translation evidence; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
-À faire: Legal review, service billing fit review, Graphify execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
+À faire: Legal review, service billing fit review, Engram execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
 Attendu: Use this fiche as the main time-tracking and service-billing functional reference, while keeping AGPL source reuse blocked for the MIT target.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use this fiche as the main time-tracking and service-billing functional
 - Security risk: `Partial`. Evidence: API authentication, security controllers, SAML controller, login link, password reset, two-factor config, rate limiter config, permissions, and roles are present. Unknown rationale: advisory history and dependency vulnerability scan were not performed.
 - Dependency risk: `Partial`. Evidence: Symfony, Doctrine, Twig, API documentation, two-factor, and frontend asset dependencies appear through repository structure and package files. Unknown rationale: lockfile state and transitive CVEs were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `src/API`, `src/Controller/TimesheetController.php`, `src/Timesheet`, `src/Invoice`, `src/Project`, `src/Customer`, `src/Entity`, `src/Repository`, `templates/invoice`, `templates/project`, `templates/customer`, `templates/dashboard`, and `translations`.
 - Reason: Kimai is highly relevant to a service-company core for time tracking, project billing, and invoice generation. AGPL means analysis must feed original functional specs only.

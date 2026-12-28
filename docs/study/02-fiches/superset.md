@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche analytics candidate completed from GitHub metadata, checked default-branch commit, Apache-2.0 license endpoint evidence, dashboard/chart/dataset/report/security paths, frontend paths, Docker/Kubernetes docs, translations, and release metadata; fiche phase is 27/27 fiches, 100% complete after this sub-batch.
-À faire: Shortlist decision, BI build-vs-integrate decision, Graphify execution, and original reporting specs are not started; downstream analytics study remains 0% complete.
+À faire: Shortlist decision, BI build-vs-integrate decision, Engram execution, and original reporting specs are not started; downstream analytics study remains 0% complete.
 Attendu: Keep Superset as the main permissive BI/reporting reference, with a product decision later between embedding/integration and rewriting a lighter native reporting layer.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Keep Superset as the main permissive BI/reporting reference, with a pro
 - Security risk: `Partial` to `High`. Evidence: database connections, SQL Lab, embedded dashboards, roles, guest tokens, reports, alerts, and external connectors create security-critical surfaces. Unknown rationale: no advisory or permission audit was performed.
 - Dependency risk: `High`. Evidence: Python, TypeScript/React, chart plugins, database drivers, browser rendering, Selenium/Playwright-like screenshot/report flows, Docker, and Helm create a large dependency surface.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `superset/charts`, `superset/dashboards`, `superset/datasets`, `superset/databases`, `superset/reports`, `superset/security`, `superset/sql_lab.py`, `superset/connectors`, `superset-frontend/src/explore`, `superset-frontend/src/dashboard`, `superset-frontend/src/pages`, and `helm`.
-- Reason: Superset can anchor BI/reporting architecture and integration decisions. Graphify should support a build-vs-integrate recommendation, not broad code reuse.
+- Reason: Superset can anchor BI/reporting architecture and integration decisions. Engram should support a build-vs-integrate recommendation, not broad code reuse.

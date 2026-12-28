@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche operations candidate completed from GitHub metadata, checked default-branch commit, Apache license endpoint evidence, README architecture evidence, microservice/public-private split evidence, WMS/MFC scope, and Spring/Kubernetes/cloud evidence; fiche phase is 27/27 fiches, 100% complete after this sub-batch.
-À faire: Shortlist decision, component-by-component license review, Graphify execution, and original WMS specs are not started; downstream WMS study remains 0% complete.
+À faire: Shortlist decision, component-by-component license review, Engram execution, and original WMS specs are not started; downstream WMS study remains 0% complete.
 Attendu: Keep OpenWMS as a WMS/MFC architecture and functional reference, but treat it as cautious inspiration because several business components are split into separate repositories, private previews, or GPL/private modules.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Keep OpenWMS as a WMS/MFC architecture and functional reference, but tr
 - Security risk: `Partial`. Evidence: warehouse control, device integration, event broker, ERP integration, and microservices create operational security surfaces. Unknown rationale: auth, tenancy, advisory, and dependency audit were not performed.
 - Dependency risk: `Partial` to `High`. Evidence: distributed Spring Boot microservices, RabbitMQ, JPA, BPMN engines, cloud platforms, and separate service repositories increase integration complexity.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `README.md`, `org.openwms.core.util`, public component repositories referenced by README such as `org.openwms.tms.transportation`, `org.openwms.tms.routing`, `org.openwms.wms.receiving`, `org.openwms.wms.movements`, `org.openwms.common.service`, and `org.openwms.common.tasks`.
-- Reason: OpenWMS can inform WMS/MFC functional boundaries and integration architecture, but Graphify should be scoped to verified public permissive components and original written specs.
+- Reason: OpenWMS can inform WMS/MFC functional boundaries and integration architecture, but Engram should be scoped to verified public permissive components and original written specs.

@@ -3,8 +3,8 @@
 ## Progress
 
 Fait: Fiche mandatory seed candidate completed from GitHub metadata, root license evidence, package metadata, README evidence, deployment paths, and module directory evidence; fiche work about 100% complete.
-À faire: Legal review, enterprise-file boundary review, and Graphify execution are not started; downstream study work about 0% complete.
-Attendu: Use this fiche as an input to CRM shortlist and Graphify planning because Twenty is a mandatory target from the approved spec.
+À faire: Legal review, enterprise-file boundary review, and Engram execution are not started; downstream study work about 0% complete.
+Attendu: Use this fiche as an input to CRM shortlist and Engram planning because Twenty is a mandatory target from the approved spec.
 
 ## Identity
 
@@ -49,8 +49,8 @@ Attendu: Use this fiche as an input to CRM shortlist and Graphify planning becau
 - Maintenance risk: `Partial`. Evidence: latest release `v2.2.0` was published on 2026-05-04 and repository metadata updated on 2026-05-06, with 45,528 stars. Concern: feature scope is CRM/platform-first, so ERP/back-office coverage gaps are product-scope risks rather than maintenance failures.
 - Dependency risk: `Partial`. Evidence: `package.json` pins a TypeScript/Nx/Yarn monorepo with dependencies and resolutions, and the README stack includes NestJS, BullMQ, PostgreSQL, Redis, React, Jotai, Linaria, and Lingui. Unknown rationale: lockfile vulnerability state and transitive dependency exposure were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: yes.
+- Engram target: yes.
 - Modules/plugins to inspect: `packages/twenty-server/src/modules/company`, `packages/twenty-server/src/modules/person`, `packages/twenty-server/src/modules/opportunity`, `packages/twenty-server/src/modules/task`, `packages/twenty-server/src/modules/workflow`, `packages/twenty-server/src/modules/dashboard`, `packages/twenty-server/src/modules/messaging`, `packages/twenty-server/src/modules/calendar`, `packages/twenty-front/src/modules/companies`, `packages/twenty-front/src/modules/people`, `packages/twenty-front/src/modules/activities`, `packages/twenty-front/src/modules/views`, `packages/twenty-front/src/modules/workflow`, `packages/twenty-front/src/modules/object-metadata`, `packages/twenty-sdk`, `packages/twenty-client-sdk`, and deployment packages under `packages/twenty-docker`.
-- Reason: Mandatory target from approved spec. Graphify should extract CRM model, workflow, extensibility, and deployment architecture signals while respecting AGPL and enterprise-file boundaries.
+- Reason: Mandatory target from approved spec. Engram should extract CRM model, workflow, extensibility, and deployment architecture signals while respecting AGPL and enterprise-file boundaries.

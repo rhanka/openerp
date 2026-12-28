@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche operations candidate completed from GitHub metadata, checked default-branch commit, COPYING evidence, MRP/model path evidence, planning examples, ERP connector evidence, deployment evidence, and localization evidence; fiche phase is 27/27 fiches, 100% complete after this sub-batch.
-À faire: Shortlist decision, legal review, Graphify execution, and original functional specs are not started; downstream study work for operations planning remains 0% complete.
+À faire: Shortlist decision, legal review, Engram execution, and original functional specs are not started; downstream study work for operations planning remains 0% complete.
 Attendu: Keep frePPLe as a high-value MRP/APS functional reference, but treat the dual-license/commercial-option wording as a legal review item before any technical inspiration beyond functional specification.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Keep frePPLe as a high-value MRP/APS functional reference, but treat th
 - Security risk: `Partial`. Evidence: webservice, Django-style modules, authentication/common paths, and deployment manifests create internet-facing surfaces. Unknown rationale: no advisory, dependency, permission, or deployment-hardening audit was performed.
 - Dependency risk: `Partial`. Evidence: C++, Python, Django-style app modules, PostgreSQL deployment, webservice, frontend, and ERP connectors create a broad dependency and integration surface. Unknown rationale: lockfiles and transitive dependencies were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `freppledb/input/models`, `freppledb/input/views`, `freppledb/output/views`, `freppledb/forecast`, `freppledb/execute`, `freppledb/erpconnection`, `src/model`, `src/solver`, `src/forecast`, `doc/examples`, and `doc/erp-integration`.
-- Reason: frePPLe is one of the strongest open functional references for MRP/APS. Graphify outputs should feed original planning specs, not copied solver logic or copied schema/API details.
+- Reason: frePPLe is one of the strongest open functional references for MRP/APS. Engram outputs should feed original planning specs, not copied solver logic or copied schema/API details.

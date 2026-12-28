@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche batch candidate completed from GitHub metadata, default-branch commit evidence, README evidence, license-file evidence, and repository path evidence; fiche phase is 11/27 fiches, about 41% complete after this batch.
-À faire: Legal review, shortlist decision, Graphify execution, and remaining corpus fiches outside this batch are not completed; fiche phase is 11/27 fiches, about 41% complete after this batch.
+À faire: Legal review, shortlist decision, Engram execution, and remaining corpus fiches outside this batch are not completed; fiche phase is 11/27 fiches, about 41% complete after this batch.
 Attendu: Use this fiche as a functional ERP and manufacturing reference input, but keep source-level reuse blocked by GPL risk.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use this fiche as a functional ERP and manufacturing reference input, b
 - Security risk: `Unknown`. Evidence checked: repository path scan found authentication and API audit paths indirectly, but no security policy, advisory review, or permission model audit was performed.
 - Dependency risk: `Partial`. Evidence: large Java and web monorepo with PLpgSQL and generated assets. Unknown rationale: dependency lockfiles, CVEs, and JavaScript supply-chain exposure were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `backend/de-metas-salesorder`, `backend/de.metas.acct.base`, `backend/de.metas.material`, `backend/de.metas.ui.web.base/src/main/java/de/metas/ui/web/crm`, `backend/de.metas.ui.web.base/src/main/java/de/metas/manufacturing`, `backend/de.metas.ui.web.base/src/main/java/de/metas/warehouse`, and `backend/de.metas.util.web/src/main/java/de/metas/rest_api`.
-- Reason: Strong ERP, accounting, warehouse, and manufacturing coverage could inform functional maps, but GPL risk means Graphify output must be used only as rewritten functional analysis and should be run only if metasfresh enters the ERP/manufacturing shortlist.
+- Reason: Strong ERP, accounting, warehouse, and manufacturing coverage could inform functional maps, but GPL risk means Engram output must be used only as rewritten functional analysis and should be run only if metasfresh enters the ERP/manufacturing shortlist.

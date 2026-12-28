@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche batch candidate completed from GitHub metadata, default-branch commit evidence, license endpoint evidence, README evidence, composer metadata, package metadata, and source path evidence; fiche phase is 11/27 fiches, about 41% complete after this batch.
-À faire: Legal review, extension ecosystem audit, Graphify execution, and remaining corpus fiches outside this batch are not completed; fiche phase is 11/27 fiches, about 41% complete after this batch.
+À faire: Legal review, extension ecosystem audit, Engram execution, and remaining corpus fiches outside this batch are not completed; fiche phase is 11/27 fiches, about 41% complete after this batch.
 Attendu: Use this fiche as a mature CRM platform functional reference only; prioritize API and customization observations over source-level reuse.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use this fiche as a mature CRM platform functional reference only; prio
 - Security risk: `Partial`. Evidence: source paths include ACL, API auth, API keys, OAuth, user security, two-factor email, LDAP dependency, and authentication modules. Unknown rationale: no advisory history, penetration findings, or permission model audit was performed.
 - Dependency risk: `Partial`. Evidence: `composer.json` and `package.json` show a large PHP and JavaScript dependency surface, including some GitHub-pinned frontend packages and dev tooling. Unknown rationale: transitive CVEs and package maintenance were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `application/Espo/Modules/Crm`, `application/Espo/Core/Api`, `application/Espo/Controllers`, `application/Espo/Core/Authentication`, `application/Espo/Core/Acl`, `application/Espo/Classes`, `client`, `frontend`, and metadata/schema resources.
-- Reason: EspoCRM is a mature CRM platform with strong API and customization evidence. Graphify is useful if the shortlist needs a compact CRM-platform comparison, but AGPL restricts output to functional analysis.
+- Reason: EspoCRM is a mature CRM platform with strong API and customization evidence. Engram is useful if the shortlist needs a compact CRM-platform comparison, but AGPL restricts output to functional analysis.

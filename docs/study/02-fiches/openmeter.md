@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche sub-batch candidate completed from GitHub metadata, default-branch commit evidence, Apache-2.0 license endpoint evidence, API specification evidence, generated client evidence, Go service path evidence, deployment chart evidence, and release metadata; fiche phase is 20/27 fiches, about 74% complete after this sub-batch.
-À faire: Billing workflow depth review, entitlement integration review, Graphify execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 20/27 fiches, about 74% complete after this sub-batch.
+À faire: Billing workflow depth review, entitlement integration review, Engram execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 20/27 fiches, about 74% complete after this sub-batch.
 Attendu: Use this fiche as the main permissive metering and usage-billing platform reference, especially for API-first usage events, meters, entitlements, and Kubernetes deployment shape.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use this fiche as the main permissive metering and usage-billing platfo
 - Security risk: `Partial`. Evidence: API auth/security spec paths, billing data, events, entitlements, and generated clients exist. Unknown rationale: advisory history, auth model audit, and dependency scan were not performed.
 - Dependency risk: `Partial`. Evidence: Go services, TypeScript clients, Python clients, TypeSpec, ClickHouse/PostgreSQL/Kafka adjacent packages, and Helm charts create a multi-runtime surface. Unknown rationale: transitive dependency exposure was not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: yes, if metering/usage billing is shortlisted.
+- Engram target: yes, if metering/usage billing is shortlisted.
 - Modules/plugins to inspect: `api/spec`, `api/openapi.yaml`, `api/v3`, `api/client/javascript`, `api/client/python`, `cmd/server`, `cmd/billing-worker`, `cmd/balance-worker`, `cmd/jobs`, `pkg`, `test/billing`, `test/subscription`, and `deploy/charts/openmeter`.
 - Reason: Apache-2.0 licensing, API-first design, and Kubernetes chart coverage make OpenMeter a strong technical mapping candidate for metered services and usage billing.
