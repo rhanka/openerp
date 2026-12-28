@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche mandatory seed candidate completed from GitHub metadata, license endpoint evidence, README evidence, package metadata, and module directory evidence; fiche work about 100% complete.
-À faire: Shortlist decision, legal review, and any conditional Graphify execution are not started; downstream study work about 0% complete.
+À faire: Shortlist decision, legal review, and any conditional Engram execution are not started; downstream study work about 0% complete.
 Attendu: Keep ERPNext in the initial shortlist discussion unless license risk or Canada/Quebec localization gaps disqualify it for deeper technical study.
 
 ## Identity
@@ -50,8 +50,8 @@ Attendu: Keep ERPNext in the initial shortlist discussion unless license risk or
 - Maintenance risk: `Partial`. Evidence: latest release `v15.107.0` was published on 2026-05-05 and repository metadata updated on 2026-05-06, with 33,603 stars. Concern: ERPNext is split across the Frappe ecosystem, so a repository-only study may miss HR/payroll or deployment components.
 - Dependency risk: `Partial`. Evidence: `pyproject.toml` lists Python package dependencies and a Frappe dependency range. Unknown rationale: full dependency lock state, transitive dependency exposure, and Frappe ecosystem package risk were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `erpnext/accounts`, `erpnext/crm`, `erpnext/selling`, `erpnext/buying`, `erpnext/stock`, `erpnext/projects`, `erpnext/support`, `erpnext/manufacturing`, `erpnext/quality_management`, `erpnext/maintenance`, `erpnext/assets`, `erpnext/subcontracting`, `erpnext/regional`, and integration paths under `erpnext/erpnext_integrations` and `erpnext/edi`.
-- Reason: Graphify if initial assessment keeps ERPNext in the shortlist. It is functionally strong but GPL-licensed, so Graphify output must feed independent functional specs only.
+- Reason: Engram if initial assessment keeps ERPNext in the shortlist. It is functionally strong but GPL-licensed, so Engram output must feed independent functional specs only.

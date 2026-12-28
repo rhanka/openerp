@@ -2,9 +2,9 @@
 
 ## Progress
 
-Fait: 27/27 candidate fiches are complete; this shortlist translates the corpus into depth decisions for clone and Graphify work without numeric ordering.
-À faire: Clone selected repositories, run Graphify on scoped modules, reconcile proprietary benchmark signals, write the functional map, MVP recommendation, and anti-copy dossier; overall study is about 70% complete.
-Attendu: Start Graphify wave A with mandatory anchors and permissive or high-gap domain anchors, because functional breadth is now documented and deeper structural analysis should be selective.
+Fait: 27/27 candidate fiches are complete; this shortlist translates the corpus into depth decisions for clone and Engram work without numeric ordering.
+À faire: Clone selected repositories, run Engram on scoped modules, reconcile proprietary benchmark signals, write the functional map, MVP recommendation, and anti-copy dossier; overall study is about 70% complete.
+Attendu: Start Engram wave A with mandatory anchors and permissive or high-gap domain anchors, because functional breadth is now documented and deeper structural analysis should be selective.
 
 ## Decision Rules
 
@@ -14,9 +14,9 @@ Attendu: Start Graphify wave A with mandatory anchors and permissive or high-gap
 - Manufacturing is a vertical pack, not the only market. Core service-company workflows stay first-class.
 - This shortlist is qualitative. It is not a numerical comparison and does not create a mechanical priority formula.
 
-## Graphify Wave A
+## Engram Wave A
 
-These projects should be cloned first and analyzed with Graphify in scoped modules only.
+These projects should be cloned first and analyzed with Engram in scoped modules only.
 
 | Domain | Projects | Why They Stay In Wave A | Reuse Boundary |
 | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ These projects should be cloned first and analyzed with Graphify in scoped modul
 | Manufacturing planning and WMS | frePPLe, OpenBoxes | frePPLe is the strongest MRP/APS reference; OpenBoxes is strong for inventory, shipments, requisitions, and distributed stock. | frePPLe is cautious despite MIT text because of dual-license wording and SPDX NOASSERTION; OpenBoxes is cautious EPL. |
 | Reporting and automation | Apache Superset, Node-RED | Superset informs BI/reporting architecture; Node-RED informs workflow automation and integration UX. | Both are usable Apache-2.0 candidates, but product fit may favor integration over rewrite. |
 
-## Graphify Wave B
+## Engram Wave B
 
 These stay available if wave A exposes gaps.
 
@@ -47,7 +47,7 @@ These stay available if wave A exposes gaps.
 | --- | --- |
 | IDURAR | Useful as a simple MERN ERP/CRM comparison, but AGPL and narrower domain depth make it less urgent than Twenty, Odoo, Dolibarr, and Aureus. |
 | Lago | Strong usage-billing reference, but AGPL and overlap with OpenMeter/Kill Bill make it wave B unless billing requirements need wallet or entitlement detail beyond the permissive projects. |
-| metasfresh | Broad ERP/manufacturing reference, but GPL-2.0 and architecture mismatch make it less efficient than Odoo, ERPNext, Dolibarr, and frePPLe for the next Graphify pass. |
+| metasfresh | Broad ERP/manufacturing reference, but GPL-2.0 and architecture mismatch make it less efficient than Odoo, ERPNext, Dolibarr, and frePPLe for the next Engram pass. |
 | OpenTCS | Valuable for AGV control, but too specialized for the broad service-company core and not necessary unless the MES pack includes vehicle routing. |
 
 ## Collaboration Extension
@@ -92,7 +92,7 @@ and audit events.
 - Canada/Quebec accounting and payroll remain the largest open-source gap. Odoo and Dolibarr provide partial Canada signals, but payroll and Quebec statutory details require public statutory sources and proprietary benchmark review.
 - MIT target remains feasible if the implementation is original and the open-source corpus is used for functional study, architecture comparison, and permissive-code inspiration only where licenses allow.
 
-## Next Graphify Scope
+## Next Engram Scope
 
 Wave A should start with narrow module lists already recorded in the fiches:
 

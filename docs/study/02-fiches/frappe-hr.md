@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche sub-batch candidate completed from GitHub metadata, default-branch commit evidence, license endpoint evidence, HR doctype evidence, payroll doctype evidence, report evidence, frontend asset evidence, and Docker evidence; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
-À faire: Canada/Quebec payroll review, legal review, Graphify execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
+À faire: Canada/Quebec payroll review, legal review, Engram execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
 Attendu: Use this fiche as the strongest open source HR/payroll functional reference so far, but keep it source-level blocked for the MIT target because of GPL.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use this fiche as the strongest open source HR/payroll functional refer
 - Security risk: `Partial`. Evidence: HR and payroll contain sensitive personal and payroll data, and Frappe permissions likely apply. Unknown rationale: permission matrix, advisory history, and dependency vulnerability scan were not performed.
 - Dependency risk: `Partial`. Evidence: app depends on Frappe framework and ecosystem release compatibility. Unknown rationale: full dependency tree and version-lock strategy were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `hrms/hr/doctype/employee_*`, `hrms/hr/doctype/attendance`, `hrms/hr/doctype/leave_*`, `hrms/hr/doctype/shift_*`, `hrms/hr/doctype/appraisal*`, `hrms/hr/doctype/interview*`, `hrms/hr/doctype/expense_claim*`, `hrms/payroll/doctype/salary_*`, `hrms/payroll/doctype/payroll_*`, `hrms/payroll/doctype/income_tax_slab`, `hrms/payroll/report`, and `hrms/public/js`.
-- Reason: This is the strongest HR/payroll functional source in the corpus so far. GPL means Graphify analysis must feed original written specs only, especially for localizable HR/payroll abstractions.
+- Reason: This is the strongest HR/payroll functional source in the corpus so far. GPL means Engram analysis must feed original written specs only, especially for localizable HR/payroll abstractions.

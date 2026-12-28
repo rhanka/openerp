@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche batch candidate completed from GitHub metadata, default-branch commit evidence, license endpoint evidence, README evidence, composer metadata, and module path evidence; fiche phase is 11/27 fiches, about 41% complete after this batch.
-À faire: Legal review, SuiteCRM 8 comparison, Graphify execution, and remaining corpus fiches outside this batch are not completed; fiche phase is 11/27 fiches, about 41% complete after this batch.
+À faire: Legal review, SuiteCRM 8 comparison, Engram execution, and remaining corpus fiches outside this batch are not completed; fiche phase is 11/27 fiches, about 41% complete after this batch.
 Attendu: Use this fiche as a mature CRM functional reference only, and document the AGPL/GPL metadata mismatch before any deeper technical study.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use this fiche as a mature CRM functional reference only, and document 
 - Security risk: `Partial`. Evidence: README references releases with security patches; modules include ACL, roles, security groups, OAuth2, SAML dependencies, and API authentication paths. Unknown rationale: no advisory history, CVE scan, or permission model audit was performed.
 - Dependency risk: `Partial`. Evidence: `composer.json` includes Slim, OAuth, SAML, Elasticsearch, Smarty, PHPMailer, HTML purifier, validators, and many legacy-compatible dependencies. Unknown rationale: transitive vulnerability and upgrade exposure were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `modules/Accounts`, `modules/Contacts`, `modules/Leads`, `modules/Opportunities`, `modules/Campaigns`, `modules/Cases`, `modules/AOS_Quotes`, `modules/AOS_Invoices`, `modules/AOS_Contracts`, `modules/AOW_WorkFlow`, `modules/AOR_Reports`, `modules/Project`, `modules/ProjectTask`, `Api/V8`, and `Api/docs`.
-- Reason: SuiteCRM is a mature CRM functional reference with strong workflow and API coverage, but AGPL requires Graphify output to remain functional analysis only.
+- Reason: SuiteCRM is a mature CRM functional reference with strong workflow and API coverage, but AGPL requires Engram output to remain functional analysis only.

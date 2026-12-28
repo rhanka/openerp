@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche sub-batch candidate completed from GitHub metadata, default-branch commit evidence, GPL-3.0 license endpoint evidence, project-management controller/model evidence, API documentation evidence, frontend evidence, localization evidence, and release metadata; fiche phase is 20/27 fiches, about 74% complete after this sub-batch.
-À faire: Edition boundary review, project-accounting fit review, Graphify execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 20/27 fiches, about 74% complete after this sub-batch.
+À faire: Edition boundary review, project-accounting fit review, Engram execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 20/27 fiches, about 74% complete after this sub-batch.
 Attendu: Use this fiche as a mature project-management functional reference, but keep all source-level reuse blocked for the MIT target because of GPL.
 
 ## Identity
@@ -49,11 +49,11 @@ Attendu: Use this fiche as a mature project-management functional reference, but
 - Security risk: `Partial`. Evidence: OAuth, SCIM, authentication settings, roles, permissions, attachments quarantine, virus scanning settings, and admin controls exist. Unknown rationale: no advisory history, permission model audit, or dependency vulnerability scan was performed.
 - Dependency risk: `Partial`. Evidence: Rails, TypeScript frontend, API docs, Docker, background workers, and many modules create a broad dependency surface. Unknown rationale: lockfile freshness and transitive CVEs were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `app/controllers/projects_controller.rb`, `app/controllers/work_packages_controller.rb`, `app/controllers/projects`, `app/controllers/work_packages`, `app/models/project.rb`, `app/models/work_package.rb`, `app/models/version.rb`, `app/models/member.rb`, `frontend`, `docs/api`, `config/locales`, and `spec/features`.
-- Reason: OpenProject is a mature service/project-management functional reference. GPL means Graphify outputs must feed independent written specs only.
+- Reason: OpenProject is a mature service/project-management functional reference. GPL means Engram outputs must feed independent written specs only.
 
 ## Collaboration Extension Notes
 

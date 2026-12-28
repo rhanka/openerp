@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche sub-batch candidate completed from GitHub metadata, default-branch commit evidence, license endpoint evidence, Laravel/Vue path evidence, API controller evidence, model evidence, and Docker Compose evidence; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
-À faire: Legal review, maintenance review, Graphify execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
+À faire: Legal review, maintenance review, Engram execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
 Attendu: Use this fiche as an AGPL functional reference for modern invoicing workflows, not as a source-level reference for the MIT target.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use this fiche as an AGPL functional reference for modern invoicing wor
 - Security risk: `Partial`. Evidence: role and ability controllers, auth controllers, Sanctum config, CORS config, backup settings, and update controllers are present. Unknown rationale: no advisory history, permission audit, or dependency vulnerability scan was performed.
 - Dependency risk: `Partial`. Evidence: Laravel, Vue, Vite, Docker, backup, PDF, media, and auth dependencies are implied by repository paths and package files. Unknown rationale: lockfile state and transitive CVEs were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `app/Models`, `app/Http/Controllers/V1/Admin/Invoice`, `app/Http/Controllers/V1/Admin/Estimate`, `app/Http/Controllers/V1/Admin/RecurringInvoice`, `app/Http/Controllers/V1/Admin/Payment`, `app/Http/Controllers/V1/Admin/Report`, `app/Http/Controllers/V1/Admin/Customer`, `app/Http/Controllers/V1/Customer`, `routes/api.php`, `resources/scripts/admin/views`, and `resources/scripts/admin/stores`.
-- Reason: Crater is useful for functional mapping of a modern small-business invoicing experience, but AGPL requires Graphify outputs to feed independent written specs only.
+- Reason: Crater is useful for functional mapping of a modern small-business invoicing experience, but AGPL requires Engram outputs to feed independent written specs only.

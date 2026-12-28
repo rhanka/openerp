@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche operations candidate completed from GitHub metadata, checked default-branch commit, README licensing section, source/assets license split, AGV control scope, dispatching/routing/scheduling paths, module evidence, and release metadata; fiche phase is 27/27 fiches, 100% complete after this sub-batch.
-À faire: Shortlist decision, legal review, Graphify execution, and original MES/shop-floor transport specs are not started; downstream shop-floor control study remains 0% complete.
+À faire: Shortlist decision, legal review, Engram execution, and original MES/shop-floor transport specs are not started; downstream shop-floor control study remains 0% complete.
 Attendu: Use OpenTCS as a shop-floor transport-control reference if the manufacturing vertical keeps AGV/material-flow scope, but do not reuse assets, docs, plant models, or code without license-by-file review.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use OpenTCS as a shop-floor transport-control reference if the manufact
 - Security risk: `Partial`. Evidence: kernel/control interfaces and vehicle communication adapters create operational control surfaces. Unknown rationale: no advisory, auth, network, or industrial-safety audit was performed.
 - Dependency risk: `Partial`. Evidence: Java 21, Gradle multi-module architecture, desktop/server applications, and external vehicle drivers create integration complexity. Unknown rationale: lockfile and dependency vulnerability state were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `opentcs-api-base`, `opentcs-kernel`, `opentcs-operationsdesk`, `opentcs-plantoverview`, `opentcs-model-editor`, `opentcs-strategies-default/src/main/java/org/opentcs/strategies/basic/dispatching`, `opentcs-strategies-default/src/main/java/org/opentcs/strategies/basic/routing`, and `opentcs-strategies-default/src/main/java/org/opentcs/strategies/basic/scheduling`.
-- Reason: OpenTCS is relevant only if the manufacturing vertical includes material-flow control, AGV dispatching, or plant-model concepts. Graphify outputs must stay at functional and conceptual level.
+- Reason: OpenTCS is relevant only if the manufacturing vertical includes material-flow control, AGV dispatching, or plant-model concepts. Engram outputs must stay at functional and conceptual level.

@@ -2,7 +2,7 @@
 
 ## Current Status
 
-Fait: methodology, license matrix, candidate corpus, 27/27 evidence fiches, shortlist v1, proprietary public-reference map, Graphify wave A, global functional map, MVP recommendation, anti-copy dossier, Canada/Quebec statutory research, MVP spec package enriched and engraved with arbitrage 2026-05-14, decision-pack (MD + PPTX) closed (12 programme decisions RESOLVED), shared-entities canon v1 published, NOTICE + anti-copy CI script + GitHub workflows, foundation implementation plan, `@sentropic` PR #151 merged.
+Fait: methodology, license matrix, candidate corpus, 27/27 evidence fiches, shortlist v1, proprietary public-reference map, Engram wave A, global functional map, MVP recommendation, anti-copy dossier, Canada/Quebec statutory research, MVP spec package enriched and engraved with arbitrage 2026-05-14, decision-pack (MD + PPTX) closed (12 programme decisions RESOLVED), shared-entities canon v1 published, NOTICE + anti-copy CI script + GitHub workflows, foundation implementation plan, `@sentropic` PR #151 merged.
 À faire: execute foundation implementation plan (lots 0-6) per `docs/superpowers/plans/2026-05-14-foundation-implementation.md`.
 Attendu: handoff to dev agent (codex / other). Porteur produit in supervision/audit mode.
 
@@ -18,7 +18,7 @@ Attendu: handoff to dev agent (codex / other). Porteur produit in supervision/au
 | `02-fiches/` | one candidate fiche per project. |
 | `03-shortlist/shortlist.md` | shortlist and rationale by domain. |
 | `04-proprietary-references/proprietary-reference-map.md` | public benchmark references only. |
-| `05-graphify/README.md` | Graphify run index and provenance. |
+| `05-engram/README.md` | Engram run index and provenance. |
 | `06-functional-map/global-functional-map.md` | cross-domain functional map. |
 | `07-mvp/mvp-recommendation.md` | MVP recommendation and deferred domains. |
 | `08-anti-copy/anti-copy-dossier.md` | recoding rules and audit checklist. |

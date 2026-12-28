@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche operations candidate completed from GitHub metadata, checked default-branch commit, Apache-2.0 license endpoint evidence, asset/CMDB path evidence, reports/security/supports/virtual modules, Docker/docs evidence, and release metadata; fiche phase is 27/27 fiches, 100% complete after this sub-batch.
-À faire: Shortlist decision, Graphify execution, and original asset/EAM-adjacent specs are not started; downstream asset-management study remains 0% complete.
+À faire: Shortlist decision, Engram execution, and original asset/EAM-adjacent specs are not started; downstream asset-management study remains 0% complete.
 Attendu: Keep Ralph as a permissive asset-management and CMDB reference for equipment lifecycle, but position it as EAM-adjacent rather than a full maintenance or manufacturing system.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Keep Ralph as a permissive asset-management and CMDB reference for equi
 - Security risk: `Partial`. Evidence: asset inventories, account/LDAP paths, security module, virtual/cloud sync, SSL certificate module, reports, and API surfaces exist. Unknown rationale: advisory history, permission model, and dependency audit were not performed.
 - Dependency risk: `Partial`. Evidence: Python/Django-style stack, Docker, LDAP, OpenStack/cloud sync, static/admin UI, and many modules create a meaningful dependency surface. Unknown rationale: lockfile freshness and transitive CVEs were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `src/ralph/assets`, `src/ralph/back_office`, `src/ralph/data_center`, `src/ralph/supports`, `src/ralph/operations`, `src/ralph/reports`, `src/ralph/api`, `src/ralph/security`, `src/ralph/virtual`, and `docs/user`.
-- Reason: Ralph is a permissive reference for equipment lifecycle and CMDB concepts. Graphify should clarify whether asset/EAM-adjacent scope belongs in core ERP or a later vertical pack.
+- Reason: Ralph is a permissive reference for equipment lifecycle and CMDB concepts. Engram should clarify whether asset/EAM-adjacent scope belongs in core ERP or a later vertical pack.

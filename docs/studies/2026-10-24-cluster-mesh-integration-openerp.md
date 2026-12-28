@@ -294,7 +294,7 @@ l interop) ».
 `engram` n'est pas un produit tiers : c'est le module mémoire du cluster mesh,
 `packages/cluster-mesh/src/engram-memory/`, identifiant de module `engram-memory`, contrat
 `memory-binding-v1`, empreinte de contrat épinglée et co-signée. Sa règle d'empreinte porte encore
-`graphify-memory/l3a-module-descriptor/v1` : c'est la couche mémoire Graphify, consolidée.
+`engram-memory/l3a-module-descriptor/v1` : c'est la couche mémoire Engram, consolidée.
 
 Sa substance : JSON canonique (JCS), chaînes de hachage (`memoryJournalChain`, `memoryZeroHash`),
 profils requis `atomic-units-v1`, `immutable-chains-v1`, `immutable-boundaries-v1`, clés d'

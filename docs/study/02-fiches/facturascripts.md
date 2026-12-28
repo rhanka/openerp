@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche batch candidate completed from GitHub metadata, default-branch commit evidence, license endpoint evidence, README evidence, composer metadata, security policy, and core path evidence; fiche phase is 11/27 fiches, about 41% complete after this batch.
-À faire: Legal review, plugin ecosystem audit, localization audit, Graphify execution, and remaining corpus fiches outside this batch are not completed; fiche phase is 11/27 fiches, about 41% complete after this batch.
+À faire: Legal review, plugin ecosystem audit, localization audit, Engram execution, and remaining corpus fiches outside this batch are not completed; fiche phase is 11/27 fiches, about 41% complete after this batch.
 Attendu: Use this fiche as a cautious accounting and invoicing ERP reference, with special attention to LGPL boundaries and Spain-oriented localization assumptions.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use this fiche as a cautious accounting and invoicing ERP reference, wi
 - Security risk: `Partial`. Evidence: `SECURITY.md` exists and README lists a security contact; composer dependencies include Google 2FA and QR code tooling. Unknown rationale: no advisory history, role model audit, or dependency vulnerability scan was performed.
 - Dependency risk: `Partial`. Evidence: `composer.json` pins PHP libraries such as Twig, PHPMailer, PDF, IBAN, 2FA, and QR code packages. Unknown rationale: transitive dependency exposure and plugin compatibility were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `Core/Controller`, `Core/Model`, `Core/Table`, `Core/Lib/API`, `Core/Lib/ExtendedController`, `Core/Translation`, `Dinamic`, and plugin extension boundaries.
-- Reason: FacturaScripts is a strong accounting and invoicing functional reference with cautious LGPL posture. Graphify is worthwhile if the shortlist needs a small-business accounting ERP reference and if outputs remain independent analysis.
+- Reason: FacturaScripts is a strong accounting and invoicing functional reference with cautious LGPL posture. Engram is worthwhile if the shortlist needs a small-business accounting ERP reference and if outputs remain independent analysis.

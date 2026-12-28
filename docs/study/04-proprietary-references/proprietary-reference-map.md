@@ -3,8 +3,8 @@
 ## Progress
 
 Fait: Public proprietary benchmark references are mapped by domain from official product pages checked on 2026-05-06; these references are separated from the open-source corpus and are not reuse sources.
-À faire: Run hands-on UX review only if accounts/trials are intentionally created later, gather statutory Canada/Quebec sources, and reconcile these benchmarks with Graphify outputs; overall study is about 70% complete.
-Attendu: Use this map as product-positioning and requirements context only, then continue with Graphify wave A because open-source structural evidence is the next blocker.
+À faire: Run hands-on UX review only if accounts/trials are intentionally created later, gather statutory Canada/Quebec sources, and reconcile these benchmarks with Engram outputs; overall study is about 70% complete.
+Attendu: Use this map as product-positioning and requirements context only, then continue with Engram wave A because open-source structural evidence is the next blocker.
 
 ## Boundary
 

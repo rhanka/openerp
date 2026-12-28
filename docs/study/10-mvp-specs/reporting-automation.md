@@ -391,7 +391,7 @@ Note (visibility 2026-05-14): pour les dashboards et reports, Visibility levels 
 2. Automation engine
    - Option A: Embed Node-RED runtime. Pros: mature event runtime. Cons: copies node palette UX, dependency surface, conflicts with typed-only guardrail.
    - Option B (recommended MVP): Native typed DSL (YAML config + typed action handlers in TS). Pros: bounded surface, fits guardrail forbidding arbitrary code; aligns with agentic guardrails. Cons: less flexible than free-form node graph.
-   - Option C: Hybrid (typed DSL in MVP, expose a Node-RED-style visual editor only for an explicit advanced pack post-MVP). Apache reuse possible with NOTICE, but only after a Graphify pass confirms a clean module boundary.
+   - Option C: Hybrid (typed DSL in MVP, expose a Node-RED-style visual editor only for an explicit advanced pack post-MVP). Apache reuse possible with NOTICE, but only after an Engram pass confirms a clean module boundary.
 
 3. Scheduled reports
    - Option A: Cron-style, human-defined schedules only. Simple, predictable, works for operational reports.

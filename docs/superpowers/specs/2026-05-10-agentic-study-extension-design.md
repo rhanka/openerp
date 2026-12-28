@@ -416,7 +416,7 @@ Phase 4, Final synthesis:
 Working directories that remain ignored by git:
 
 - `research/sources/<candidate-slug>/` for raw clones
-- `research/graphify/<candidate-scope>/` for raw Graphify outputs
+- `research/engram/<candidate-scope>/` for raw Engram outputs
 
 ## 16. Reporting Format
 
@@ -446,7 +446,7 @@ Before claiming the extension complete, the following must be true:
   link;
 - every open source fiche records its license file path, declared license,
   reuse classification, and checked revision or release;
-- raw clones and raw Graphify outputs are not staged;
+- raw clones and raw Engram outputs are not staged;
 - the final synthesis Markdown contains an Agentic Extension section that
   leads with functional value;
 - the PPTX file exists and can be opened or inspected programmatically.

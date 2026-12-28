@@ -2,7 +2,7 @@
 
 ## Progress
 
-Fait: MVP recommendation drafted from global functional map, shortlist, and Graphify anchor syntheses; module-level specs enriched and engraved with arbitrage 2026-05-14 (12 programme decisions RESOLVED); decision-pack closed (MD + PPTX); shared-entities canon v1 published; foundation implementation plan ready.
+Fait: MVP recommendation drafted from global functional map, shortlist, and Engram anchor syntheses; module-level specs enriched and engraved with arbitrage 2026-05-14 (12 programme decisions RESOLVED); decision-pack closed (MD + PPTX); shared-entities canon v1 published; foundation implementation plan ready.
 À faire: execute foundation implementation lots 0-6 per `docs/superpowers/plans/2026-05-14-foundation-implementation.md`; consume `@sentropic` capabilities (PR #151 merged) for MCP + OTel + policy hooks + multi-tenant identity + marketplace primitives + sandbox API.
 Attendu: dev relay on foundation impl; porteur produit in supervision/audit mode. Cadrage phase closed 2026-05-14.
 

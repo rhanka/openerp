@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche sub-batch candidate completed from GitHub metadata, default-branch commit evidence, license endpoint evidence, plugin path evidence, installer evidence, API path evidence, and translation evidence; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
-À faire: Edition boundary review, Canada/Quebec HR/payroll localization review, Graphify execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
+À faire: Edition boundary review, Canada/Quebec HR/payroll localization review, Engram execution, and remaining corpus fiches outside this sub-batch are not completed; fiche phase is 16/27 fiches, about 59% complete after this sub-batch.
 Attendu: Use this fiche as a mature HRM functional reference, while treating source-level reuse as blocked for the MIT target because of GPL.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Use this fiche as a mature HRM functional reference, while treating sou
 - Security risk: `Partial`. Evidence: authentication, OAuth, admin, installer, upgrader, permissions, and API paths exist. Unknown rationale: advisory history, role model audit, data protection review, and dependency scan were not performed.
 - Dependency risk: `Partial`. Evidence: PHP, Vue, TypeScript, Twig, Composer, installer client, and generated API tooling are present. Unknown rationale: lockfile freshness and transitive CVEs were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `src/plugins/orangehrmPimPlugin`, `src/plugins/orangehrmLeavePlugin`, `src/plugins/orangehrmTimePlugin`, `src/plugins/orangehrmAttendancePlugin`, `src/plugins/orangehrmRecruitmentPlugin`, `src/plugins/orangehrmPerformancePlugin`, `src/plugins/orangehrmClaimPlugin`, `src/plugins/orangehrmCorePlugin`, `src/plugins/orangehrmAdminPlugin`, `src/plugins/orangehrmAuthenticationPlugin`, `installer/Migration`, and `devTools/generate`.
 - Reason: OrangeHRM is valuable for HRM workflow mapping and plugin modularization analysis, but GPL limits outputs to independent functional specs.

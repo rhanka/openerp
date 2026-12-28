@@ -2,7 +2,7 @@
 
 ## Avancement
 
-Fait: etude corpus, fiches, shortlist, Graphify wave A, extension collaboration, extension agentique, carte fonctionnelle, recommandation MVP, dossier anti-copy, recherche Canada/Quebec, specs MVP enrichies, decision-pack arbitrage 2026-05-14 cloturé (12 decisions programme + 30 decisions spec), shared-entities canon v1, NOTICE, anti-copy-grep script, veille charts, PR @sentropic mergee, plan d'implementation foundation publie.
+Fait: etude corpus, fiches, shortlist, Engram wave A, extension collaboration, extension agentique, carte fonctionnelle, recommandation MVP, dossier anti-copy, recherche Canada/Quebec, specs MVP enrichies, decision-pack arbitrage 2026-05-14 cloturé (12 decisions programme + 30 decisions spec), shared-entities canon v1, NOTICE, anti-copy-grep script, veille charts, PR @sentropic mergee, plan d'implementation foundation publie.
 À faire: démarrer le sprint impl foundation (lot 0 à 6 du plan `2026-05-14-foundation-implementation.md`); les decisions sont figees, le canon transverse `shared-entities-v1.md` sert de contrat.
 Attendu: relais dev par autre agent (codex) sur PR `@sentropic` BR-26 + lots foundation OpenERP; toi en supervision/audit.
 
@@ -25,7 +25,7 @@ La collaboration est une couche transverse du produit ("transverse layer"), pas 
 | Element | Resultat |
 | --- | --- |
 | Corpus open source | 44 projets documentes par fiches, dont 17 ajouts collaboration. |
-| Graphify | 32 runs TypeScript-runtime, dont BookStack, Baserow et Zulip pour l'extension collaboration. |
+| Engram | 32 runs TypeScript-runtime, dont BookStack, Baserow et Zulip pour l'extension collaboration. |
 | Proprietary references | Workday, Wave, QuickBooks, Sage, SAP Business One et autres gardes comme benchmarks publics uniquement. |
 | Collaboration references | Notion, ClickUp, Airtable, Monday, Asana, Slack et Teams comme benchmarks publics uniquement. |
 | Agentic references | Corpus agentique, 50 entreprises datees et design spaces runtime/identite/autonomie/marketplace/supervision. |
@@ -54,7 +54,7 @@ La conclusion de reuse est prudente:
 - Rocket.Chat est exploitable seulement avec revue fichier par fichier a cause des zones enterprise;
 - Outline, Anytype, AppFlowy, Docmost, Logseq, Plane, Vikunja, NocoDB, Mattermost, Taiga et Huly restent des references fonctionnelles ou publiques selon leur licence et leur structure.
 
-Graphify a ete applique a BookStack, Baserow et Zulip pour isoler des patterns generiques: permissions wiki, noyau database/workspace et communication asynchrone. Les graphes servent a comprendre les domaines; ils ne deviennent pas une source de copie.
+Engram a ete applique a BookStack, Baserow et Zulip pour isoler des patterns generiques: permissions wiki, noyau database/workspace et communication asynchrone. Les graphes servent a comprendre les domaines; ils ne deviennent pas une source de copie.
 
 ## Collaboration MVP Impact
 
@@ -215,7 +215,7 @@ The product must expose version state, preflight checks, backup requirement, mig
 | --- | --- |
 | Corpus | `docs/study/01-corpus/corpus-report.md` |
 | Shortlist | `docs/study/03-shortlist/shortlist.md` |
-| Graphify dossier | `docs/study/05-graphify/README.md` |
+| Engram dossier | `docs/study/05-engram/README.md` |
 | Functional map | `docs/study/06-functional-map/global-functional-map.md` |
 | MVP recommendation | `docs/study/07-mvp/mvp-recommendation.md` |
 | Collaboration MVP addendum | `docs/study/07-mvp/collaboration-mvp-addendum.md` |

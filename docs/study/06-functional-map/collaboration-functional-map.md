@@ -8,7 +8,7 @@ to coordinate without turning OpenERP into a generic Notion, ClickUp, Airtable,
 or Slack clone.
 
 The map is based on the collaboration corpus, proprietary public benchmarks,
-fiches, and Graphify summaries for BookStack, Baserow, and Zulip.
+fiches, and Engram summaries for BookStack, Baserow, and Zulip.
 
 ## embedded collaboration
 
@@ -52,7 +52,7 @@ Required capabilities:
 
 Evidence anchors:
 
-- BookStack Graphify: content entities, permission derivation, search, exports,
+- BookStack Engram: content entities, permission derivation, search, exports,
   references, and API formatting.
 - Proprietary public benchmarks: Notion and Airtable only as public expectation
   references.
@@ -76,7 +76,7 @@ Required capabilities:
 
 Evidence anchors:
 
-- Baserow Graphify: tables, dynamic fields, views, rows, linked records,
+- Baserow Engram: tables, dynamic fields, views, rows, linked records,
   forms, tokens, webhooks, and API surfaces.
 - Plane, Huly, OpenProject, Vikunja, Taiga, and Focalboard as functional
   references only or cautious references.
@@ -102,7 +102,7 @@ Required capabilities:
 
 Evidence anchors:
 
-- Zulip Graphify: users, organizations, recipients, streams, topics, direct
+- Zulip Engram: users, organizations, recipients, streams, topics, direct
   messages, reactions, notifications, exports, OpenAPI, and permission checks.
 - Rocket.Chat and Mattermost as cautious or functional references.
 - Slack and Microsoft Teams as public benchmarks only.

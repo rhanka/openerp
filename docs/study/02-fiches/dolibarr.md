@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche mandatory seed candidate completed from GitHub metadata, GPL license evidence, README evidence, module directory evidence, language directory evidence, and deployment path evidence; fiche work about 100% complete.
-À faire: Shortlist decision, legal review, and any conditional Graphify execution are not started; downstream study work about 0% complete.
+À faire: Shortlist decision, legal review, and any conditional Engram execution are not started; downstream study work about 0% complete.
 Attendu: Keep Dolibarr in the initial shortlist discussion for ERP/back-office coverage unless license risk or architectural fit disqualifies deeper study.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Keep Dolibarr in the initial shortlist discussion for ERP/back-office c
 - Maintenance risk: `Partial`. Evidence: latest release `23.0.2` was published on 2026-04-04 and repository metadata updated on 2026-05-06, with 7,164 stars. Concern: architecture is a PHP monolith and may be less aligned with the future Svelte/TypeScript backend direction, though it remains a valuable functional reference.
 - Dependency risk: `Partial`. Evidence: repository tree includes vendored PHP/JavaScript dependencies under `htdocs/includes` and multiple `composer.json`/`composer.lock` files, plus Docker build paths. Unknown rationale: dependency license aggregation, freshness, and CVE exposure were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `htdocs/accountancy`, `htdocs/compta`, `htdocs/societe`, `htdocs/contact`, `htdocs/contrat`, `htdocs/projet`, `htdocs/ticket`, `htdocs/fichinter`, `htdocs/holiday`, `htdocs/expensereport`, `htdocs/hrm`, `htdocs/mrp`, `htdocs/bom`, `htdocs/workstation`, `htdocs/product`, `htdocs/reception`, `htdocs/expedition`, `htdocs/api`, `htdocs/webhook`, `htdocs/webservices`, and `htdocs/langs/fr_CA`.
-- Reason: Graphify if initial assessment keeps Dolibarr in the shortlist for ERP/back-office coverage. It is functionally broad but GPL-licensed, so Graphify output must feed independent functional specs only.
+- Reason: Engram if initial assessment keeps Dolibarr in the shortlist for ERP/back-office coverage. It is functionally broad but GPL-licensed, so Engram output must feed independent functional specs only.

@@ -48,7 +48,7 @@ The selected approach is a funnel study:
 2. Evaluate each project using a normalized assessment grid.
 3. Shortlist the strongest candidates per domain.
 4. Clone and analyze the shortlisted repositories.
-5. Run Graphify deeply only on the shortlist.
+5. Run Engram deeply only on the shortlist.
 6. Produce written functional specifications from the research outputs.
 
 Odoo, Twenty, ERPNext, and Dolibarr are mandatory initial candidates, but the corpus is not limited to them. The study must discover additional open source products that cover parts of the scope, especially MES/MRP/WMS, accounting, HR, payroll, recurring billing, field/service operations, and maintenance.
@@ -116,11 +116,11 @@ The anti-copy audit should check:
 
 This is a risk-control process, not a final legal opinion. If the project becomes commercially deployed at scale, the license matrix and anti-copy process should be reviewed by counsel.
 
-## 6. Graphify Use
+## 6. Engram Use
 
-Graphify must be used after the initial assessment, not across the entire raw corpus.
+Engram must be used after the initial assessment, not across the entire raw corpus.
 
-The minimum Graphify targets are:
+The minimum Engram targets are:
 
 - Odoo, including relevant industry/manufacturing modules or community modules where available;
 - Twenty;
@@ -128,18 +128,18 @@ The minimum Graphify targets are:
 - the strongest MES/MRP/WMS candidates discovered during the corpus phase;
 - any accounting, HR, or payroll project that appears strong enough to influence MVP scope.
 
-For each Graphify run, the study should capture:
+For each Engram run, the study should capture:
 
 - repository URL;
 - branch, tag, or commit;
 - license files;
 - modules/plugins included;
-- Graphify HTML output;
-- Graphify JSON output;
-- Graphify report;
+- Engram HTML output;
+- Engram JSON output;
+- Engram report;
 - extraction notes and limitations.
 
-Graphify outputs are research artifacts. They do not become implementation specs directly. They feed the written functional specifications and architecture analysis.
+Engram outputs are research artifacts. They do not become implementation specs directly. They feed the written functional specifications and architecture analysis.
 
 ## 7. Functional Specification Outputs
 
@@ -174,7 +174,7 @@ The study must deliver:
 3. Functional map: full-scope domain map for services, recurring services, back office, and manufacturing/MES.
 4. MVP functional specs: implementation-ready specs for the selected first modules.
 5. License and anti-copy dossier: license matrix, reuse classification, recoding rules, and audit checklist.
-6. Graphify dossier: generated HTML/JSON/reports and a synthesis of each analyzed repository.
+6. Engram dossier: generated HTML/JSON/reports and a synthesis of each analyzed repository.
 
 ## 9. End-Of-Study Decisions
 

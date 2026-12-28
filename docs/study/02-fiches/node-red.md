@@ -3,7 +3,7 @@
 ## Progress
 
 Fait: Fiche automation candidate completed from GitHub metadata, checked default-branch commit, Apache-2.0 license endpoint evidence, editor/runtime/registry/admin path evidence, localization evidence, test evidence, and release metadata; fiche phase is 27/27 fiches, 100% complete after this sub-batch.
-À faire: Shortlist decision, workflow-engine fit review, Graphify execution, and original integration/automation specs are not started; downstream workflow automation study remains 0% complete.
+À faire: Shortlist decision, workflow-engine fit review, Engram execution, and original integration/automation specs are not started; downstream workflow automation study remains 0% complete.
 Attendu: Keep Node-RED as the main permissive low-code workflow automation reference, but decide later whether to embed, integrate, or implement a smaller native automation builder.
 
 ## Identity
@@ -49,8 +49,8 @@ Attendu: Keep Node-RED as the main permissive low-code workflow automation refer
 - Security risk: `Partial` to `High`. Evidence: workflow runtime, credentials, auth, plugins, external modules, admin APIs, storage, projects, and arbitrary integration nodes can execute or move sensitive data. Unknown rationale: no advisory, sandboxing, credential handling, or tenancy audit was performed.
 - Dependency risk: `High`. Evidence: Node.js monorepo, editor browser dependencies, runtime plugins, registry/external modules, and integration nodes create a broad dependency surface.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: conditional.
+- Engram target: conditional.
 - Modules/plugins to inspect: `packages/node_modules/@node-red/editor-api`, `packages/node_modules/@node-red/editor-client/src/js`, `packages/node_modules/@node-red/runtime`, `packages/node_modules/@node-red/registry`, `packages/node_modules/@node-red/nodes`, `packages/node_modules/@node-red/util`, and `test/unit/@node-red`.
-- Reason: Node-RED can inform the ERP automation/integration layer. Graphify should support an embed/integrate/rewrite decision and original workflow specs.
+- Reason: Node-RED can inform the ERP automation/integration layer. Engram should support an embed/integrate/rewrite decision and original workflow specs.

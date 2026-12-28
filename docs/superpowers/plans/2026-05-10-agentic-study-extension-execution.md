@@ -4,9 +4,9 @@
 
 **Goal:** Execute the OpenERP agentic study extension as a phased research effort that delivers business agent families, governance and runtime design spaces, dated deep research, anti-copy controls, and a unified final synthesis on top of the existing OpenERP study.
 
-**Architecture:** This is a research execution plan, not application code. It extends `docs/study/` with a new `docs/study/12-agentic/` directory, keeps raw clones and raw Graphify outputs under ignored `research/sources/` and `research/graphify/`, and converts all findings into OpenERP-written analysis before any later implementation. The agent runtime base for the future product is `@sentropic` (MIT TypeScript SDK owned by the user). External agent frameworks are reference only.
+**Architecture:** This is a research execution plan, not application code. It extends `docs/study/` with a new `docs/study/12-agentic/` directory, keeps raw clones and raw Engram outputs under ignored `research/sources/` and `research/engram/`, and converts all findings into OpenERP-written analysis before any later implementation. The agent runtime base for the future product is `@sentropic` (MIT TypeScript SDK owned by the user). External agent frameworks are reference only.
 
-**Tech Stack:** Markdown, CSV, Git, GitHub/web evidence, optional Graphify, shell verification, WebSearch and WebFetch for dated deep-research sources, optional Playwright visual checks for diagrams and PPTX previews, Python or office tooling for PPTX update if needed.
+**Tech Stack:** Markdown, CSV, Git, GitHub/web evidence, optional Engram, shell verification, WebSearch and WebFetch for dated deep-research sources, optional Playwright visual checks for diagrams and PPTX previews, Python or office tooling for PPTX update if needed.
 
 ---
 
@@ -56,7 +56,7 @@ Use these OpenERP-authored documents as primary inputs:
 - `docs/study/01-corpus/corpus-report.md`
 - `docs/study/03-shortlist/shortlist.md`
 - `docs/study/04-proprietary-references/proprietary-reference-map.md`
-- `docs/study/05-graphify/README.md`
+- `docs/study/05-engram/README.md`
 - `docs/study/06-functional-map/global-functional-map.md`
 - `docs/study/06-functional-map/collaboration-functional-map.md`
 - `docs/study/07-mvp/mvp-recommendation.md`
@@ -130,7 +130,7 @@ Create or modify these paths during execution:
 - `docs/study/11-final-package/final-synthesis.md`
 - `docs/study/11-final-package/openerp-final-synthesis.pptx`
 - `research/sources/` (ignored)
-- `research/graphify/` (ignored)
+- `research/engram/` (ignored)
 
 ## Parallelization Map
 
@@ -1882,12 +1882,12 @@ rg -n "20(24|25|26)" docs/study/04-proprietary-references/agentic-references.md 
 
 Expected: dated mentions appear in every research file.
 
-- [ ] **Step 6: Verify raw clones and Graphify outputs are not staged**
+- [ ] **Step 6: Verify raw clones and Engram outputs are not staged**
 
 Run:
 
 ```bash
-git status --short --ignored research/sources research/graphify
+git status --short --ignored research/sources research/engram
 ```
 
 Expected: directories may exist but their contents must not appear in the staged or working tree of `git status`.

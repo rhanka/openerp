@@ -5,7 +5,7 @@
 openerp-scope-map-viewport.png
 *.swp
 research/sources/
-research/graphify/
+research/engram/
 node_modules/
 .svelte-kit/
 dist/

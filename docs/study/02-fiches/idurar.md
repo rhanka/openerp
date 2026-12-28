@@ -49,8 +49,8 @@ Attendu: Keep IDURAR as a simple ERP/CRM functional reference only; do not use i
 - Security risk: `Partial`. Evidence: `SECURITY.md` exists and backend dependencies include bcrypt, JWT, rate limiting, CORS, and file upload packages. Unknown rationale: no security advisory review, permission model audit, or dependency scan was performed.
 - Dependency risk: `Partial`. Evidence: backend uses Express, Mongoose, html-pdf, multer, OpenAI, Resend, and other npm packages; frontend uses React, Ant Design, Redux, Vite, and React Quill. Unknown rationale: lockfile CVEs and maintenance status were not audited.
 
-## Graphify Eligibility
+## Engram Eligibility
 
-- Graphify target: no.
+- Engram target: no.
 - Modules/plugins to inspect: If later reconsidered, inspect `backend/src/controllers/appControllers`, `backend/src/controllers/middlewaresControllers/createCRUDController`, `backend/src/routes`, `backend/src/models`, `frontend/src/router`, and locale paths.
-- Reason: IDURAR is AGPL and appears narrower than other CRM and ERP candidates in this batch. It is useful as a simple functional reference, but not an efficient Graphify target unless the shortlist specifically needs a lightweight MERN invoicing/CRM comparison.
+- Reason: IDURAR is AGPL and appears narrower than other CRM and ERP candidates in this batch. It is useful as a simple functional reference, but not an efficient Engram target unless the shortlist specifically needs a lightweight MERN invoicing/CRM comparison.
